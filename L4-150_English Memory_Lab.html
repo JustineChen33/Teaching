@@ -1,0 +1,189 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English Memory Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:#233b36;font:16px/1.65 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px}h1{font-size:32px;line-height:1.15;margin:10px 0}h2{line-height:1.35}small,.muted{color:#62746e}button,select,input{font:inherit}button,select{border:1px solid #c9d5ce;border-radius:12px;padding:12px 16px;background:white;color:inherit;cursor:pointer}button:hover{border-color:#397d68;background:#eaf5ee}button:disabled{cursor:default;opacity:.65}.primary{background:#276c59;color:white;border:none}.primary:hover{background:#1c5142}.card{background:white;border:1px solid #dce4dc;border-radius:20px;padding:24px;margin:18px 0;box-shadow:0 5px 20px #233b3609}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.grid button{text-align:left}.options{display:grid;gap:10px}.options button{text-align:left}.correct{background:#d9f2e2!important;border-color:#4b9a6d!important}.wrong{background:#fbe4df!important;border-color:#c96b5e!important}.bar{height:9px;background:#e3e9e3;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#39866e}.tag{font-size:12px;letter-spacing:1.4px;font-weight:700;color:#397d68}.feedback{background:#f0f5ef;padding:17px;border-radius:12px;margin-top:16px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.spread{justify-content:space-between}input{border:1px solid #aebfb5;border-radius:10px;padding:12px;width:100%}details{margin:10px 0}summary{cursor:pointer}#app:focus{outline:none}textarea{width:100%;min-height:100px;font:inherit;padding:12px;border-radius:10px;border:1px solid #c9d5ce}@media(max-width:500px){main{padding:12px}.card{padding:17px}h1{font-size:26px}}</style><main><header><div><div class="tag">RETRIEVE · CONNECT · CREATE</div><h1>English Memory Lab</h1><small>高中英語記憶實驗室</small></div><button onclick="home()">首頁</button></header><div id="app" tabindex="-1"></div></main><script>
+const raw=`boast|v./n.|自誇|to talk with too much pride about yourself or your achievements|boast about one's success|吹噓自己的成就
+confess|v.|坦承|to admit that you have done something wrong or kept something secret|confess to a crime|坦承犯罪
+courageous|adj.|勇敢的|willing to face danger or difficulty despite fear|a courageous decision|勇敢的決定
+curiosity|n.|好奇心|a strong desire to know or learn something|arouse curiosity|激起好奇心
+delight|n./v.|欣喜；使高興|great pleasure or to give someone great pleasure|to my delight|令我欣喜的是
+determination|n.|決心|the quality of continuing to try despite difficulties|show great determination|展現堅強的決心
+dignity|n.|尊嚴|a sense of worth and self-respect|treat someone with dignity|有尊嚴地對待某人
+diligent|adj.|勤勉的|working carefully and steadily|a diligent student|勤勉的學生
+disappoint|v.|使失望|to fail to meet someone's hopes or expectations|disappoint one's parents|讓父母失望
+embarrass|v.|使尷尬|to make someone feel awkward or ashamed|embarrass someone in public|在公開場合使人尷尬
+faithful|adj.|忠實的|remaining true to a person, belief, or promise|a faithful friend|忠實的朋友
+furious|adj.|狂怒的|extremely angry|be furious with someone|對某人非常生氣
+generosity|n.|慷慨|willingness to give or share more than expected|an act of generosity|慷慨之舉
+grateful|adj.|感激的|feeling or showing thanks|be grateful to someone for help|因某人的幫助而感激
+grief|n.|悲痛|deep sadness, especially after a loss|overcome with grief|悲痛欲絕
+guilty|adj.|內疚的；有罪的|feeling responsible for wrongdoing or legally responsible for a crime|feel guilty about lying|因說謊而內疚
+jealousy|n.|嫉妒|unhappy feelings about another person's advantages or relationships|feel a sense of jealousy|感到嫉妒
+loyal|adj.|忠誠的|continuing to support someone or something|remain loyal to a team|對團隊保持忠誠
+modest|adj.|謙虛的；不大的|not boasting about achievements, or not large in amount|a modest income|不高的收入
+pessimistic|adj.|悲觀的|expecting bad things to happen|be pessimistic about the future|對未來感到悲觀
+cooperate|v.|合作|to work together toward a shared goal|cooperate with others|與他人合作
+criticize|v.|批評|to express disapproval or point out faults|criticize someone for being late|批評某人遲到
+discourage|v.|使氣餒；阻止|to make someone lose confidence or try to prevent an action|discourage someone from smoking|勸阻某人吸菸
+flatter|v.|奉承|to praise someone excessively, often to gain favor|flatter one's boss|奉承上司
+hesitation|n.|猶豫|a pause caused by uncertainty|without hesitation|毫不猶豫
+insult|n./v.|侮辱|a rude remark or action, or to offend someone deliberately|take something as an insult|將某事視為侮辱
+intend|v.|打算|to plan or mean to do something|intend to study abroad|打算出國留學
+interfere|v.|干涉；妨礙|to become involved unwantedly or prevent normal progress|interfere with sleep|妨礙睡眠
+mercy|n.|慈悲|kindness shown toward someone you could punish|show mercy to someone|對某人展現慈悲
+mutual|adj.|互相的|shared by two or more people|mutual respect|相互尊重
+obedient|adj.|順從的|willing to follow rules or orders|be obedient to authority|服從權威
+offend|v.|冒犯|to make someone upset or angry by what you say or do|offend someone's feelings|傷害某人的感情
+oppose|v.|反對|to disagree with or act against something|oppose a proposal|反對提案
+persuasion|n.|說服|the act of convincing someone to do or believe something|powers of persuasion|說服能力
+quarrel|n./v.|爭吵|an angry disagreement or to have one|quarrel with a friend|與朋友爭吵
+respectful|adj.|恭敬的|showing politeness and respect|be respectful of others|尊重他人
+sincerity|n.|真誠|the quality of being honest and genuine|speak with sincerity|真誠地說話
+courtesy|n.|禮貌|polite and considerate behavior|common courtesy|基本禮貌
+clarify|v.|釐清|to make something easier to understand|clarify a misunderstanding|釐清誤會
+concept|n.|概念|a general idea or principle|a basic concept|基本概念
+creativity|n.|創造力|the ability to produce original ideas|encourage creativity|鼓勵創造力
+evaluate|v.|評估|to judge the quality, value, or effectiveness of something|evaluate the results|評估結果
+explanation|n.|解釋|a statement that makes something clear|provide an explanation|提供解釋
+fluent|adj.|流利的|able to speak or write a language smoothly|be fluent in English|英文流利
+fundamental|adj./n.|基本的；基本原則|forming an essential foundation, or an essential principle|a fundamental principle|基本原則
+illustrate|v.|說明；畫插圖|to explain with examples or pictures|illustrate a point|舉例說明觀點
+intellectual|adj./n.|智力的；知識分子|related to thinking and reasoning, or a person engaged in serious thought|intellectual curiosity|求知慾
+intelligence|n.|智力|the ability to learn, understand and reason|artificial intelligence|人工智慧
+interpret|v.|詮釋；口譯|to explain the meaning of something or translate speech|interpret the results|解讀結果
+logical|adj.|合邏輯的|based on clear and sensible reasoning|a logical conclusion|合乎邏輯的結論
+memorize|v.|背記|to learn something so that you can remember it exactly|memorize a poem|背誦詩歌
+objective|n./adj.|目標；客觀的|a goal, or based on facts rather than feelings|an objective assessment|客觀的評估
+philosophy|n.|哲學；人生觀|the study of basic questions about existence and knowledge, or a set of guiding beliefs|a philosophy of life|人生哲學
+recall|v./n.|回想|to bring a memory back to mind, or the ability to do so|recall a childhood memory|回想童年記憶
+reflect|v.|反映；反思|to show an image or quality, or think deeply about something|reflect on one's mistakes|反思自己的錯誤
+relevant|adj.|相關的|directly connected to the matter being considered|be relevant to the topic|與主題相關
+revise|v.|修改|to change something to improve or correct it|revise a draft|修改草稿
+significance|n.|重要性；意義|the importance or meaning of something|realize the significance of education|了解教育的重要性
+candidate|n.|候選人；應徵者|a person seeking a job or elected position|a suitable candidate|合適的候選人
+colleague|n.|同事|a person you work with|a former colleague|前同事
+competitive|adj.|競爭激烈的；好勝的|involving competition or eager to win|a competitive market|競爭激烈的市場
+consume|v.|消耗；消費|to use up resources or eat or drink something|consume energy|消耗能源
+consumer|n.|消費者|a person who buys goods or services|consumer rights|消費者權益
+economic|adj.|經濟的|related to trade, money, or the economy|economic growth|經濟成長
+efficiency|n.|效率|the ability to achieve results with little waste|improve efficiency|提升效率
+finance|n./v.|財務；資助|the management of money or to provide money for something|finance a project|資助一項計畫
+financial|adj.|財務的|related to money and its management|financial support|財務支援
+invest|v.|投資|to put money, time, or effort into something for future benefit|invest in education|投資教育
+launch|v./n.|推出；發射|to start or introduce something, or the act of doing so|launch a new product|推出新產品
+occupation|n.|職業|a person's regular work or job|state your occupation|說明你的職業
+profession|n.|專業職業|a type of work requiring specialized knowledge or training|the medical profession|醫療專業
+profitable|adj.|有利潤的|producing more money than is spent|a profitable business|有利潤的企業
+promising|adj.|有前途的|showing signs of future success|a promising career|有前途的職涯
+promotion|n.|升遷；促銷|advancement to a higher position or activities to increase sales|get a promotion|獲得升遷
+proposal|n.|提案；求婚|a formal suggestion or an offer of marriage|submit a proposal|提交提案
+reputation|n.|名聲|the general opinion people have about someone or something|build a good reputation|建立良好聲譽
+retire|v.|退休|to stop working, usually because of age|retire from teaching|從教職退休
+campaign|n./v.|運動；發起活動|an organized series of actions for a goal, or to take part in one|launch a campaign|發起運動
+civilization|n.|文明|a developed human society and its culture|ancient civilization|古代文明
+community|n.|社區；社群|a group of people sharing a place or interest|the local community|當地社區
+declare|v.|宣布|to announce something formally or publicly|declare independence|宣布獨立
+diversity|n.|多樣性|the presence of many different types or groups|cultural diversity|文化多樣性
+equality|n.|平等|the state of having the same rights or opportunities|gender equality|性別平等
+era|n.|時代|a period of time marked by particular events or features|the digital era|數位時代
+establish|v.|建立|to set up something intended to last|establish a relationship|建立關係
+ethnic|adj.|民族的|related to a group sharing cultural traditions or ancestry|an ethnic minority|少數族群
+generation|n.|世代|people born and living around the same time|the younger generation|年輕世代
+immigrant|n.|移民|a person who moves to another country to live|an immigrant family|移民家庭
+inflation|n.|通貨膨脹|a general rise in prices over time|rising inflation|通膨上升
+influential|adj.|有影響力的|having the power to affect people or events|an influential writer|有影響力的作家
+issue|n./v.|議題；發布|an important topic or to officially provide something|issue a statement|發布聲明
+privacy|n.|隱私|the right or ability to keep personal matters private|protect one's privacy|保護個人隱私
+protest|n./v.|抗議|an expression of strong disagreement or to express it|protest against a law|抗議一項法律
+reform|n./v.|改革|a change intended to improve a system, or to make such a change|educational reform|教育改革
+refugee|n.|難民|a person forced to leave home because of danger or persecution|a refugee camp|難民營
+regulation|n.|法規|an official rule controlling an activity|safety regulations|安全規定
+fossil|n./adj.|化石；化石的|preserved remains or traces of ancient living things|fossil fuels|化石燃料
+humidity|n.|濕度|the amount of water vapor in the air|high humidity|高濕度
+hurricane|n.|颶風|a powerful tropical storm with very strong winds|a powerful hurricane|強烈颶風
+oxygen|n.|氧氣|a gas needed by most living things to breathe|oxygen supply|氧氣供應
+phenomenon|n.|現象|an observable event or fact, especially an unusual one|a natural phenomenon|自然現象
+poisonous|adj.|有毒的|containing a substance that can cause illness or death|poisonous mushrooms|有毒的菇類
+preserve|v.|保存；保護|to keep something safe or in its original condition|preserve cultural heritage|保存文化遺產
+recycle|v.|回收|to process used materials so they can be used again|recycle plastic bottles|回收塑膠瓶
+satellite|n.|衛星|an object that moves around a planet or other larger body|a communications satellite|通訊衛星
+solar|adj.|太陽的|related to the sun or energy from it|solar energy|太陽能
+species|n.|物種|a group of organisms of the same biological kind|an endangered species|瀕危物種
+statistics|n.|統計數據|numerical information collected and analyzed|official statistics|官方統計資料
+nutritious|adj.|有營養的|containing substances needed for good health|a nutritious meal|營養豐富的一餐
+physical|adj.|身體的；物理的|related to the body or material world|physical activity|身體活動
+infection|n.|感染|illness caused by harmful microorganisms entering the body|prevent infection|預防感染
+injure|v.|使受傷|to cause physical harm to someone|injure one's knee|傷到膝蓋
+recovery|n.|康復；恢復|the process of returning to a normal or healthy condition|make a full recovery|完全康復
+laboratory|n.|實驗室|a room equipped for scientific experiments|a research laboratory|研究實驗室
+delicate|adj.|精緻的；脆弱的|easily damaged or requiring careful handling|a delicate situation|需要謹慎處理的情況
+durable|adj.|耐用的|able to last a long time without damage|durable materials|耐用材料
+elegant|adj.|優雅的|graceful and stylish in appearance or manner|an elegant dress|優雅的洋裝
+fierce|adj.|兇猛的；激烈的|very aggressive or involving strong competition|fierce competition|激烈競爭
+flexible|adj.|有彈性的|able to bend or adapt easily|a flexible schedule|有彈性的時程
+fragile|adj.|易碎的；脆弱的|easily broken or damaged|a fragile ecosystem|脆弱的生態系統
+harsh|adj.|嚴厲的；惡劣的|unpleasantly severe or unkind|harsh criticism|嚴厲的批評
+identical|adj.|完全相同的|exactly the same|be identical to the original|與原件完全相同
+incredible|adj.|難以置信的|extremely surprising or hard to believe|an incredible achievement|令人難以置信的成就
+intense|adj.|強烈的|extremely strong in degree or feeling|intense pressure|強烈的壓力
+magnificent|adj.|壯麗的|extremely beautiful or impressive|a magnificent view|壯麗的景色
+mild|adj.|溫和的|not strong, severe, or extreme|mild symptoms|輕微症狀
+mysterious|adj.|神祕的|difficult to explain or understand|a mysterious disappearance|神祕的失蹤
+outstanding|adj.|傑出的|exceptionally good|outstanding performance|傑出的表現
+permanent|adj.|永久的|lasting indefinitely without change|permanent damage|永久性傷害
+precise|adj.|精確的|exact and accurate|precise measurements|精確的測量
+remarkable|adj.|非凡的|unusual or impressive enough to deserve attention|remarkable progress|顯著進步
+severe|adj.|嚴重的；嚴厲的|very serious or extreme in degree|severe weather|惡劣天氣
+distribute|v.|分發；分配|to give or spread things among people or places|distribute food to families|分發食物給家庭
+disturb|v.|打擾|to interrupt someone's peace or activity|disturb one's sleep|打擾某人的睡眠
+dominate|v.|支配|to have control or a leading position over others|dominate the market|主導市場
+estimate|n./v.|估計|an approximate judgment of amount or value, or to make one|estimate the cost|估計成本
+exhaust|n./v.|使筋疲力盡；耗盡；廢氣|to use up completely or make very tired, or waste gases from an engine|exhaust natural resources|耗盡自然資源
+expand|v.|擴大|to become or make something larger in size or scope|expand a business|擴展業務
+extend|v.|延長；延伸|to make something longer in time or distance|extend the deadline|延長截止期限
+fulfill|v.|實現；履行|to achieve something desired or carry out a duty|fulfill a promise|履行承諾
+imply|v.|暗示|to suggest something without saying it directly|imply that something is wrong|暗示某事不對勁
+impose|v.|強加|to officially force a rule or burden on someone|impose restrictions on travel|對旅行施加限制
+monitor|n./v.|監控|to observe and check something regularly, or a device for doing so|monitor progress|監控進度
+obtain|v.|獲得|to get something, often through effort|obtain permission|獲得許可
+predict|v.|預測|to say what is likely to happen in the future|predict the outcome|預測結果
+relieve|v.|緩解|to reduce pain, stress, or difficulty|relieve stress|緩解壓力
+resemble|v.|相像|to look or be similar to someone or something|resemble one's mother|長得像母親
+resolve|v./n.|解決；決心|to find a solution or a firm determination|resolve a conflict|解決衝突
+restore|v.|恢復；修復|to return something to its previous condition|restore confidence|恢復信心
+shift|n./v.|轉移；改變|a change in position or direction, or to make such a change|shift one's attention|轉移注意力`;
+const words=raw.split('\n').map((s,i)=>{let [w,pos,zh,def,col,cz]=s.split('|');return {i,w,pos,zh,def,col,cz}});
+const extra={disappoint:'disappointment (n.) 失望；to my disappointment 令我失望的是',embarrass:'embarrassment (n.) 尷尬；feel embarrassed 感到尷尬',discourage:'discouragement (n.) 氣餒；discourage A from V-ing 阻止 A 做某事',invest:'investment (n.) 投資；make an investment 進行投資',retire:'retirement (n.) 退休；early retirement 提早退休',establish:'establishment (n.) 建立；機構',fulfill:'fulfillment (n.) 履行；滿足感',statistics:'statistic (n.) 單項統計數據；statistics 統計學（單數用法）',laboratory:'lab (n.) 實驗室（簡稱）',objective:'achieve an objective 達成目標；remain objective 保持客觀',issue:'a social issue 社會議題',reflect:'reflect light 反射光線；reflect on experience 反思經驗',modest:'a modest person 謙虛的人',promotion:'sales promotion 促銷活動',proposal:'a marriage proposal 求婚',launch:'launch a satellite 發射衛星',guilty:'be found guilty 被判有罪',recall:'recall a product 召回產品',physical:'physical laws 物理定律',delight:'delight the audience 使觀眾欣喜',finance:'personal finance 個人理財',resolve:'show strong resolve 展現堅定決心',economic:'economic 經濟的；economical 節省的',imply:'imply 暗示；infer 推論',resemble:'resemble + 人或物，不加 to',species:'單複數同形：one species, many species',fragile:'fragile 強調易受損；delicate 也可指精緻或需謹慎處理',loyal:'loyal to a person or group；faithful to a promise or belief'};
+const patterns=`Had it not been for + N, S + would have p.p.|要不是……|過去反事實假設，省略 if 後倒裝|Had it not been for my coach's encouragement, I would have given up long ago.|give up 放棄|Had it not been for|If it had not|Had not it been for|Were it not for
+It was not until ... that ...|直到……才……|強調句，that 後正常語序|It was not until I failed the mock exam that I realized the significance of reviewing regularly.|realize the significance of 了解……的重要性|that I realized|did I realize|when I realized|that did I realize
+S + is said/believed + to have p.p.|據說曾經……|被動語態與完成式不定詞|The old town is said to have preserved its original appearance despite numerous wars.|despite + N 儘管|to have preserved|to preserving|having preserved|to have preserve
+Only by + V-ing + 倒裝|唯有……才能……|句首限制性副詞片語，主要子句倒裝|Only by cooperating with one another can we resolve this issue.|cooperate with 與……合作|can we resolve|we can resolve|can resolve we|we resolve can
+So + adj. + be + S + that ...|如此……以致於……|so 前置引起倒裝|So intense was the competition that several candidates gave up halfway.|give up halfway 半途而廢|was the competition|the competition was|did the competition|the competition did
+..., which + V|這件事……|非限定關係子句指涉前面整件事|Many students memorize words without context, which makes it hard for them to use the words in writing.|make it hard for sb to V 使某人難以……|which makes|that makes|what makes|which make
+Given that + S + V, ...|考慮到……|given that 引導表示已知條件的子句|Given that our population is aging, the government should pay more attention to medical care for the elderly.|pay attention to 注意|Given that|Given to|Despite that|Because of
+With + O + V-ing/p.p., S + V|隨著……|with 複合結構，主動用 V-ing，被動用 p.p.|With inflation rising, more and more consumers are choosing to cook at home.|choose to V 選擇……|inflation rising|inflation rises|inflation to rising|inflation rise
+Whether ... or not + depends on ...|……與否取決於……|whether 名詞子句作主詞|Whether we succeed or not depends, to a large extent, on our determination.|to a large extent 在很大程度上|Whether we succeed|Whether do we succeed|If do we succeed|Whether we succeeding
+What + S + V + is/was ...|最讓……的是……|what 名詞子句作主詞|What impressed me most was the generosity of the local people.|impress sb most 令某人印象最深|What impressed me most|That impressed me most|What did impress me most|Which impressed me most
+It is + adj. + of sb + to V|某人真是……|of 引出被評價的人|It was generous of her to share her notes with the whole class.|share A with B 與 B 分享 A|of her to share|of she to share|for her sharing|of her share
+S + cannot help + V-ing|忍不住……|cannot help 後接動名詞，也可用 cannot help but + 原形|I couldn't help feeling embarrassed when my mistake was pointed out in front of everyone.|in front of 在……面前|feeling embarrassed|to feeling embarrassed|felt embarrassed|feel embarrassed
+Adj. + as + S + may seem, ...|雖然……|as 讓步子句的形容詞前置|Remarkable as the invention may seem, it raises concerns about privacy.|raise concerns about 引起對……的疑慮|Remarkable as the invention may seem|As remarkable the invention may seem|Remarkable as may the invention seem|Remarkably as the invention may seem
+The reason why ... is that ...|……的原因是……|why 關係副詞及 that 表語子句|The reason why many teenagers feel pessimistic is that they constantly compare themselves with others online.|compare A with B 比較 A 與 B|is that|is because of|is due to|is why that
+Looking back, S + should have p.p.|回想起來，當時應該……|分詞構句與過去未履行的義務或遺憾|Looking back, I should have apologized to my friend for my rude remarks after our quarrel.|apologize to sb for sth 為某事向某人道歉|should have apologized|should have apologize|should had apologized|should have apologizing
+Compared with + N, S + V|和……相比|過去分詞片語，修飾主要子句主詞|Compared with paper books, e-books are more portable but less durable.|more/less + adj. 更／較不……|Compared with|Comparing to with|Compare with|Having compare with`.split('\n').map((s,i)=>{let [name,zh,rule,ex,col,a,b,c,d]=s.split('|');return {i,name,zh,rule,ex,col,a,opts:[a,b,c,d]}});
+const app=document.querySelector('#app'),cats=['A 情緒與個性','B 人際與態度','C 學習與思考','D 工作與經濟','E 社會與時事','F 科學、環境與健康','G 好用形容詞','H 好用動詞'],ends=[20,38,58,77,96,114,132,150];const cat=i=>ends.findIndex(x=>i<x);let data={};try{data=JSON.parse(localStorage.getItem('memoryLabV1')||'{}')}catch{};function save(){try{localStorage.setItem('memoryLabV1',JSON.stringify(data))}catch{}};const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};const today=()=>new Date().toLocaleDateString('en-CA');function mastered(r){return r&&r.hits>=3&&r.days?.length>=2&&r.typed&&r.modes?.length>=2&&!r.wrong}function stat(id){return data[id]||{hits:0,wrong:false,days:[],modes:[]}}let mode,queue,total,completed,current,missed,locked,attempted,choiceList;
+const modes=['meaning','partners','recall','sentence','writing','mixed'];let progress={},sessions={};try{let v=JSON.parse(localStorage.getItem('memoryLabCoverageV2')||'{}');progress=v.progress||{};sessions=v.sessions||{}}catch{};
+function persist(){try{localStorage.setItem('memoryLabCoverageV2',JSON.stringify({progress,sessions}))}catch{}}
+function target(k){return k==='mixed'?166:['sentence','writing'].includes(k)?16:150}
+function cover(id){if(!modes.includes(mode))return;let a=progress[mode]||[];if(!a.includes(id))a.push(id);progress[mode]=a;persist()}
+function checkpoint(){if(!modes.includes(mode))return;sessions[mode]={queue,current,total,completed:[...completed],missed:[...missed],locked};persist()}
+function resumeNext(){checkpoint();next()}
+
+function home(){let m=words.filter(w=>mastered(data['w'+w.i])).length,p=patterns.filter(w=>mastered(data['p'+w.i])).length,wrong=Object.values(data).filter(r=>r.wrong).length;app.innerHTML=`<section class="card"><div class="tag">YOUR LEARNING SPACE</div><h2 lang="en">“Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.”</h2><p class="muted">試過，失敗過。沒關係。再試，再失敗，失敗得更好。</p><p class="muted" style="text-align:right">Samuel Beckett（山繆・貝克特），<em>Worstward Ho</em>（1983）</p><div class="row spread"><b>單字精熟 ${m} / 150</b><b>句型精熟 ${p} / 16</b></div><div class="bar"><i style="width:${(m+p)/166*100}%"></i></div><p class="muted">精熟條件：至少兩天、兩種題型、三次獨立答對，包含一次無選項作答。</p><p><b>固定練習範圍：全部 150 個單字與 16 個句型</b></p><label>每輪新題數 <select id="count"><option>10</option><option>20</option><option>30</option><option value="all">全部</option></select></label><p class="muted">各模式獨立累積覆蓋率，未完成的輪次會自動續接。錯題重練不占新題名額。</p></section><section class="grid">${[['meaning','01 Meaning Match','英文定義辨識'],['partners','02 Word Partners','搭配詞填空'],['recall','03 Active Recall','無選項拼字提取'],['sentence','04 Sentence Builder','句型填空與重組'],['writing','05 Writing Challenge','句型寫作與自我檢核'],['mixed','06 Mixed Practice','交錯複習']].map(([k,t,d])=>`<button onclick="start('${k}')"><b>${t}</b><br><small>${d}</small><br><small>覆蓋 ${ (progress[k]||[]).length } / ${target(k)}${sessions[k]?" · 可續接":""}</small></button>`).join('')}</section><section class="card"><div class="row"><button onclick="start('review')">錯題重練 (${wrong})</button><button onclick="start('due')">今日到期複習</button><button onclick="library()">完整教材</button><button onclick="report()">學習紀錄</button></div><p class="muted">答錯不扣分。閱讀解析後，錯題會隔幾題再次出現。紀錄儲存在此瀏覽器。</p></section>`}
+function start(k){mode=k;if(sessions[k]){let v=sessions[k];queue=v.queue;total=v.total;completed=new Set(v.completed);missed=new Set(v.missed);if(v.locked){next()}else{current=v.current;locked=false;attempted=false;render();checkpoint()}return}let count=document.querySelector('#count')?.value||'10';let ws=words;let pool=(k==='sentence'||k==='writing')?patterns.map(p=>({id:'p'+p.i,type:k==='writing'?'writing':'sentence'})):ws.map(w=>({id:'w'+w.i,type:k==='mixed'?shuffle(['meaning','partners','recall'])[0]:k}));if(k==='mixed')pool.push(...patterns.map(p=>({id:'p'+p.i,type:'sentence'})));if(k==='review'||k==='due'){pool=[...words.map(w=>({id:'w'+w.i,type:'recall'})),...patterns.map(p=>({id:'p'+p.i,type:'sentence'}))].filter(x=>k==='review'?data[x.id]?.wrong:data[x.id]&&data[x.id].due<=Date.now())}if(modes.includes(k)){let seen=progress[k]||[];if(seen.length>=target(k)){if(!confirm('此模式已完整覆蓋。是否開始新一輪全覆蓋練習？'))return;progress[k]=[];seen=[];persist()}pool=pool.filter(x=>!seen.includes(x.id))}pool=shuffle(pool);queue=count==='all'||k==='review'||k==='due'?pool:pool.slice(0,+count);total=queue.length;completed=new Set();missed=new Set();if(!total){app.innerHTML='<section class="card"><h2>目前沒有待練習的題目。</h2><button onclick="home()">返回首頁</button></section>';return}next()}
+function next(){if(!queue.length){finish();return}current=queue.shift();locked=false;attempted=false;render();checkpoint()}
+function render(){let {id,type}=current,p=id[0]==='p',x=(p?patterns:words)[+id.slice(1)],prompt='',answer='',opts=null; if(p){answer=x.a;prompt=x.ex.replace(x.a,'_____');if(type==='sentence'&&!current.retry)opts=shuffle(x.opts);if(type==='writing')prompt=x.name+'　'+x.zh}else if(type==='meaning'||type==='recall'){prompt=x.def;answer=x.w;if(type==='meaning'){let candidates=words.filter(y=>y.i!==x.i&&y.pos===x.pos);let same=shuffle(candidates.filter(y=>cat(y.i)===cat(x.i)));let others=shuffle(candidates.filter(y=>cat(y.i)!==cat(x.i)));opts=shuffle([x.w,...[...same,...others].slice(0,3).map(y=>y.w)])}}else{let re=new RegExp('\\b'+x.w+'\\b','i');let col=x.col;if(!re.test(col)){if(x.w==='regulation')re=/regulations/;else if(x.w==='statistic')re=/statistics/;else if(x.w==='species')re=/species/;}let match=col.match(re);answer=match?match[0]:x.w;prompt=match?col.replace(re,'_____'):x.def;}
+current.answer=answer;choiceList=opts;app.innerHTML=`<section class="card"><div class="row spread"><span class="tag">${type.toUpperCase()} ${current.retry?' · RETRY':''}</span><small>${completed.size} / ${total} 完成</small></div><div class="bar"><i style="width:${completed.size/total*100}%"></i></div><h2>${esc(prompt)}</h2>${type==='partners'?`<p>${esc(x.cz)}<br><small>${esc(x.def)}</small></p>`:''}${type==='writing'?`<p>請用此句型寫一個與高中生活、社會議題或個人經驗相關的英文句子，並嘗試使用片語：${esc(x.col)}</p><textarea id="entry" placeholder="Write your own sentence here..."></textarea><button class="primary" onclick="writingCheck()">查看範例與檢核</button>`:opts?`<div class="options">${opts.map((o,i)=>`<button id="o${i}" onclick="check(${i})">${String.fromCharCode(65+i)}. ${esc(o)}</button>`).join('')}</div>`:`<form onsubmit="event.preventDefault();check()"><input id="entry" autocomplete="off" spellcheck="false" placeholder="Type your answer" required><p><button class="primary">Check answer</button> <button type="button" onclick="reveal()">想不起來</button></p></form>`}<div id="feedback" aria-live="polite"></div></section>`;document.querySelector('#entry')?.focus()}
+function norm(s){return s.trim().toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ')}function check(i){if(locked)return;let val=choiceList?choiceList[i]:document.querySelector('#entry').value;let ok=norm(val)===norm(current.answer);if(choiceList){document.querySelector('#o'+i)?.classList.add(ok?'correct':'wrong')}grade(ok,!choiceList)}function reveal(){if(!locked)grade(false,false)}function detailsFor(){let p=current.id[0]==='p',x=(p?patterns:words)[+current.id.slice(1)];return p?`<b>${esc(x.name)}</b>　${esc(x.zh)}<p>${esc(x.rule)}</p><p>${esc(x.ex)}</p><b>片語：</b>${esc(x.col)}`:`<b>${esc(x.w)} (${esc(x.pos)})　${esc(x.zh)}</b><p>${esc(x.def)}</p><div class="tag">WORD PARTNERS</div><b>${esc(x.col)}</b><br>${esc(x.cz)}${extra[x.w]?`<p><b>延伸記憶：</b>${esc(extra[x.w])}</p>`:''}`}
+function grade(ok,typed){locked=true;let r=stat(current.id);if(ok){r.hits++;r.days=[...new Set([...r.days,today()])];r.modes=[...new Set([...r.modes,current.type==='sentence'?(typed?'sentence-recall':'sentence-choice'):current.type])];r.typed=r.typed||typed;r.wrong=false;r.due=Date.now()+86400000*Math.min(7,r.hits);completed.add(current.id);cover(current.id)}else{r.wrong=true;r.due=Date.now();missed.add(current.id);let retry={...current,retry:true,type:current.id[0]==='p'?'sentence':'recall'};queue.splice(Math.min(3,queue.length),0,retry)}data[current.id]=r;save();checkpoint();document.querySelectorAll('.options button,form button,form input').forEach(b=>b.disabled=true);document.querySelector('#feedback').innerHTML=`<div class="feedback"><b>${ok?'✓ Correct!':'再練一次。這題會稍後重新出現。'}</b><p>正確答案：<strong>${esc(current.answer)}</strong></p>${detailsFor()}</div><p><button class="primary" onclick="next()">Next →</button></p>`}
+function writingCheck(){let s=document.querySelector('#entry').value.trim();if(!s){alert('請先寫一句英文。');return}document.querySelector('#feedback').innerHTML=`<div class="feedback">${detailsFor()}<p>請自行檢查：</p><label><input style="width:auto" type="checkbox"> 句型結構正確</label><br><label><input style="width:auto" type="checkbox"> 時態、詞性與搭配正確</label><br><label><input style="width:auto" type="checkbox"> 句意完整且自然</label><p class="muted">此模式不自動判斷作文正確性，也不計入精熟度。</p></div><p><button class="primary" onclick="completed.add(current.id);cover(current.id);locked=true;checkpoint();next()">下一題</button></p>`}
+function finish(){delete sessions[mode];persist();app.innerHTML=`<section class="card"><div class="tag">SESSION COMPLETE</div><h2>完成本輪挑戰！</h2><p>完成 ${completed.size} 項練習，曾答錯 ${missed.size} 項。</p>${modes.includes(mode)?`<p>此模式累積覆蓋：${(progress[mode]||[]).length} / ${target(mode)}</p>`:""}${[...missed].map(id=>{let x=(id[0]==='p'?patterns:words)[+id.slice(1)];return `<p><b>${esc(x.w||x.name)}</b>　${esc(x.col)}</p>`}).join('')}<button class="primary" onclick="home()">返回首頁</button></section>`}
+function library(){app.innerHTML=`<section class="card"><h2>完整教材</h2>${cats.map((c,i)=>`<details><summary>${c}</summary>${words.filter(w=>cat(w.i)===i).map(w=>`<p><b>${w.i+1}. ${esc(w.w)} (${esc(w.pos)})</b>　${esc(w.zh)}<br>${esc(w.def)}<br>${esc(w.col)}　${esc(w.cz)}${extra[w.w]?'<br>'+esc(extra[w.w]):''}</p>`).join('')}</details>`).join('')}<details><summary>16 個句型</summary>${patterns.map(p=>`<p><b>${p.i+1}. ${esc(p.name)}</b>　${esc(p.zh)}<br>${esc(p.rule)}<br>${esc(p.ex)}<br>${esc(p.col)}</p>`).join('')}</details></section>`}
+function report(){app.innerHTML=`<section class="card"><h2>個人學習紀錄</h2><p>已練習 ${Object.keys(data).length} / 166 項</p>${Object.entries(data).map(([id,r])=>{let x=(id[0]==='p'?patterns:words)[+id.slice(1)];return `<p><b>${esc(x.w||x.name)}</b>　${mastered(r)?'已精熟':r.wrong?'待加強':'學習中'} · 答對 ${r.hits} 次</p>`}).join('')}<button onclick="exportData()">匯出學習紀錄 CSV</button> <button onclick="if(confirm('確定清除本機學習紀錄？')){data={};progress={};sessions={};save();persist();home()}">清除紀錄</button></section>`}function exportData(){let csv='\ufeff項目,答對次數,狀態\n'+Object.entries(data).map(([id,r])=>{let x=(id[0]==='p'?patterns:words)[+id.slice(1)];return '"'+(x.w||x.name).replace(/"/g,'""')+'",'+r.hits+','+(mastered(r)?'已精熟':r.wrong?'待加強':'學習中')}).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='memory_lab_progress.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}home();</script></html>
