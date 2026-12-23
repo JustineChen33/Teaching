@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>English Vocabulary & Challenges</title>
+  <title>Learning Hub - 課程練習目錄</title>
   <style>
     * {
       box-sizing: border-box;
@@ -11,7 +11,7 @@
       padding: 0;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", sans-serif;
       background-color: #f4f6f9;
       color: #2c3e50;
       padding: 40px 20px;
@@ -24,39 +24,97 @@
     }
     header {
       text-align: center;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
     header h1 {
       font-size: 24px;
       font-weight: 700;
       color: #1a202c;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     header p {
       font-size: 14px;
       color: #718096;
     }
-    .card-list {
+    .accordion-group {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
+    }
+    details.date-folder {
+      background-color: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+    }
+    summary.date-header {
+      list-style: none;
+      padding: 18px 22px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #1a202c;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+      background-color: #ffffff;
+      transition: background-color 0.15s ease;
+    }
+    summary.date-header::-webkit-details-marker {
+      display: none;
+    }
+    summary.date-header:hover {
+      background-color: #f8fafc;
+    }
+    .date-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .date-badge {
+      background-color: #edf2f7;
+      color: #4a5568;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+    .chevron {
+      font-size: 13px;
+      color: #718096;
+      transition: transform 0.2s ease;
+    }
+    details[open] .chevron {
+      transform: rotate(180deg);
+    }
+    .entry-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 4px 18px 18px 18px;
+      border-top: 1px solid #edf2f7;
+      background-color: #fafbfc;
     }
     .card {
       display: flex;
       align-items: center;
       justify-content: space-between;
       background-color: #ffffff;
-      padding: 18px 22px;
-      border-radius: 12px;
+      padding: 14px 18px;
+      border-radius: 10px;
       text-decoration: none;
       color: #2d3748;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
       border: 1px solid #e2e8f0;
       transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
+    .card:first-child {
+      margin-top: 10px;
+    }
     .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
       border-color: #cbd5e0;
     }
     .card-info {
@@ -72,6 +130,14 @@
       border-radius: 6px;
       width: fit-content;
     }
+    .tag-zh {
+      background-color: #fff5f5;
+      color: #c53030;
+    }
+    .tag-challenge {
+      background-color: #faf5ff;
+      color: #6b46c1;
+    }
     .tag-l4 {
       background-color: #ebf8ff;
       color: #2b6cb0;
@@ -81,11 +147,11 @@
       color: #2f855a;
     }
     .card-title {
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 600;
     }
     .arrow {
-      font-size: 18px;
+      font-size: 16px;
       color: #a0aec0;
       font-weight: bold;
     }
@@ -94,50 +160,114 @@
 <body>
   <div class="container">
     <header>
-      <h1>English Learning Hub</h1>
-      <p>點擊下方單元開始練習</p>
+      <h1>Learning Hub</h1>
+      <p>點擊日期展開課程單元進行練習</p>
     </header>
 
-    <div class="card-list">
-      <a href="1209%20L4%20word%20300_.html" class="card">
-        <div class="card-info">
-          <span class="tag tag-l4">Level 4</span>
-          <span class="card-title">L4 Word 300 (1209)</span>
-        </div>
-        <span class="arrow">→</span>
-      </a>
+    <div class="accordion-group">
+      <!-- 1223 類別（預設展開） -->
+      <details class="date-folder" open>
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>1223 形近字特訓</span>
+            <span class="date-badge">5 個單元</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="%E5%BD%A2%E8%BF%91%E5%AD%971%20%E9%81%B8%E5%AD%97%E5%A1%AB%E7%A9%BA.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-zh">基礎練習</span>
+              <span class="card-title">形近字 1：選字填空</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
 
-      <a href="L4-150_English%20Memory_Lab.html" class="card">
-        <div class="card-info">
-          <span class="tag tag-l4">Level 4</span>
-          <span class="card-title">L4-150 English Memory Lab</span>
-        </div>
-        <span class="arrow">→</span>
-      </a>
+          <a href="%E5%BD%A2%E8%BF%91%E5%AD%972%20%E6%90%AD%E9%85%8D%E6%8B%BC%E5%9C%96.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-zh">基礎練習</span>
+              <span class="card-title">形近字 2：搭配拼圖</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
 
-      <a href="L4-50%20Challenge.html" class="card">
-        <div class="card-info">
-          <span class="tag tag-l4">Challenge</span>
-          <span class="card-title">L4-50 Challenge</span>
-        </div>
-        <span class="arrow">→</span>
-      </a>
+          <a href="%E5%BD%A2%E8%BF%91%E5%AD%973%20%E7%9C%9F%E5%81%87%E5%88%A4%E5%AE%98.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-zh">基礎練習</span>
+              <span class="card-title">形近字 3：真假判官</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
 
-      <a href="Voca_FoodTruck.html" class="card">
-        <div class="card-info">
-          <span class="tag tag-voca">Vocabulary</span>
-          <span class="card-title">Voca: Food Truck</span>
-        </div>
-        <span class="arrow">→</span>
-      </a>
+          <a href="%E5%BD%A2%E8%BF%91%E5%AD%974%20%E9%85%8D%E5%B0%8D%E6%B6%88%E6%B6%88%E6%A8%82.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-zh">基礎練習</span>
+              <span class="card-title">形近字 4：配對消消樂</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
 
-      <a href="Voca_Subway.html" class="card">
-        <div class="card-info">
-          <span class="tag tag-voca">Vocabulary</span>
-          <span class="card-title">Voca: Subway</span>
+          <a href="1223%E5%BD%A2%E8%BF%91%E5%AD%97%E9%80%B2%E9%9A%8E%E6%8C%91%E6%88%B0.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-challenge">進階挑戰</span>
+              <span class="card-title">1223 形近字進階挑戰</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
         </div>
-        <span class="arrow">→</span>
-      </a>
+      </details>
+
+      <!-- 1209 類別（預設收合，點擊展開） -->
+      <details class="date-folder">
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>1209 英文單字與挑戰</span>
+            <span class="date-badge">5 個單元</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="1209%20L4%20word%20300_.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-l4">Level 4</span>
+              <span class="card-title">L4 Word 300 (1209)</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="L4-150_English%20Memory_Lab.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-l4">Level 4</span>
+              <span class="card-title">L4-150 English Memory Lab</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="L4-50%20Challenge.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-l4">Challenge</span>
+              <span class="card-title">L4-50 Challenge</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="Voca_FoodTruck.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-voca">Vocabulary</span>
+              <span class="card-title">Voca: Food Truck</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="Voca_Subway.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-voca">Vocabulary</span>
+              <span class="card-title">Voca: Subway</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </details>
     </div>
   </div>
 </body>
