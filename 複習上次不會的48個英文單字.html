@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>看圖記 48 個英文單字</title>
+<meta name="claude:search" content="Interactive English vocabulary handout for Traditional Chinese speakers: 48 illustrated word cards in five themed groups, each with pronunciation, memory hook, collocations and an example sentence. Includes a guess-the-word picture game, cover-up self-testing and five ten-question fill-in-the-blank exercises. Bright yellow picture-dictionary look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1a22);--ink:light-dark(#20203f,#f4f1ea);--dim:light-dark(#5a5a75,#b9b6c6);--hero:light-dark(#ffcb3d,#54420b);--sky:light-dark(#d5ebff,#1c3048);--card:light-dark(#fff,#282733);--line:light-dark(#d9d9e3,#454356);--red:light-dark(#c9341f,#ff8f7c);--ok:light-dark(#19733f,#7fdca4);--en:Fredoka,"Noto Sans TC",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}#ws section{scroll-margin-top:60px}@media(max-width:900px){#ws section{scroll-margin-top:100px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-weight:900;font-size:clamp(32px,5vw,50px);line-height:1.12}h2{font-weight:900;font-size:clamp(28px,4vw,38px);line-height:1.15}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button{font:500 16px/1.3 "Noto Sans TC",sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:12px;min-height:44px;padding:8px 16px;cursor:pointer}
+button[aria-pressed=true],button.main{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid #2f6fde;outline-offset:2px}
+svg{display:block;width:100%;height:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.hero{background:var(--hero)}.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(18px,3vw,44px);align-items:center}
+.hero p{margin-top:12px;max-width:34em}#gp{border-radius:22px;overflow:hidden}
+#go{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}#go button{font:600 19px var(--en)}
+#go .y{background:#19733f;color:#fff;border-color:#19733f}#go .n{background:#c9341f;color:#fff;border-color:#c9341f}
+#gr{min-height:52px;font-weight:500}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}#gp{order:-1}}
+</style>
+<header class="band hero"><div class="in"><div>
+<h1>看圖記 48 個英文單字</h1><p>先猜猜看：這張圖是哪個字？</p>
+<div id="go"></div><p id="gr" aria-live="polite"></p><button id="gn" type="button">下一張圖</button></div>
+<div id="gp"></div></div></header>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink);padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between}
+.scroll{overflow-x:auto;display:flex;gap:4px;max-width:100%}.scroll a{flex:none;color:var(--ink);font-weight:700;text-decoration:none;padding:9px 10px;border-radius:10px}.scroll a:hover{background:var(--hero)}
+.tg{display:flex;gap:8px}.tg button{padding:6px 12px}
+</style>
+<div><nav><div class="in"><div class="scroll" id="lk"></div><div class="tg"><button id="hz" type="button" aria-pressed="false">遮中文</button><button id="hw" type="button" aria-pressed="false">遮英文</button></div></div></nav>
+<style>
+.gh{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}.gh p{color:var(--dim)}
+.cs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:34px 26px}
+.cd{display:flex;flex-direction:column}.pic{border-radius:18px;overflow:hidden}
+.hd{display:flex;gap:10px;align-items:center;margin-top:12px}.hd h3{font:600 28px/1.1 var(--en);flex:1;overflow-wrap:anywhere}
+.hd button{border-width:0;background:var(--hero);padding:0;width:44px;flex:none}.hd button svg{width:22px;margin:auto}
+.ip{color:var(--dim);font-size:15px}.mn{font-weight:700;font-size:18px}
+.hk{background:var(--sky);border-radius:12px;padding:8px 12px;margin:10px 0;font-size:15px}
+.cd ul{list-style:none;margin:0;padding:0}.cd li{padding:5px 0;border-bottom:1px solid var(--line)}.cd li span{color:var(--dim);font-size:15px}
+.en{font-family:var(--en);font-weight:500;font-size:17px}.ex{margin-top:10px}.ex .zz{color:var(--dim);font-size:15px}
+.nt{font-size:15px;margin-top:8px;color:var(--red)}.cd b{font-weight:600;color:var(--red)}
+.kn{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;min-height:44px;cursor:pointer;font-weight:500;align-self:start}.kn input{width:22px;height:22px;accent-color:#19733f}
+.hz .cd:not(.sh) .zz,.hw .cd:not(.sh) h3,.hw .cd:not(.sh) b,.hw .cd:not(.sh) .ip,.hw .cd:not(.sh) .nt,.hz .cd:not(.sh) .nt,.hz .cd:not(.sh) .hk,.hw .cd:not(.sh) .hk{color:transparent!important;background:var(--line);border-radius:6px;user-select:none}
+.hz .cd,.hw .cd{cursor:pointer}.gf{margin-top:28px}
+</style>
+<main id="ws"></main></div>
+<style>
+#qz{background:var(--sky)}.qb{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.qg{display:grid;grid-template-columns:minmax(200px,270px) minmax(0,1fr);gap:28px;align-items:start}.qg.sp{grid-template-columns:minmax(0,1fr)}
+#bk{position:sticky;top:16px;display:flex;flex-wrap:wrap;gap:8px}#bk button{font:600 17px var(--en);padding:6px 13px}#bk button.us{opacity:.4}
+#qs{list-style:none;margin:0;padding:0;counter-reset:q}#qs li{background:var(--card);border-radius:14px;padding:14px 16px 14px 48px;margin-bottom:10px;position:relative;counter-increment:q}#qs li::before{content:counter(q);position:absolute;left:18px;top:16px;font:600 20px var(--en)}
+.s{font:500 18px/2 var(--en)}.bl{font:600 17px var(--en)!important;min-width:130px;border-width:0 0 3px;border-radius:6px 6px 0 0;padding:4px 10px;background:var(--sky);color:var(--ink);border-color:var(--ink);min-height:44px;text-align:center}
+input.bl{width:170px;border-style:solid}.bl.on{background:var(--hero)}.bl.y{border-color:var(--ok);color:var(--ok)}.bl.n{border-color:var(--red);color:var(--red)}
+.fb{font-size:15px;margin-top:6px}.fb strong{font-family:var(--en);font-size:17px}.fb .y{color:var(--ok)}.fb .n{color:var(--red)}
+#sc{font-weight:700;font-size:20px;min-height:32px}#cp{width:100%;height:220px;font:16px/1.5 var(--en);margin-top:12px}
+@media(max-width:700px){.qg{grid-template-columns:minmax(0,1fr);gap:14px}#bk{top:0;z-index:3;background:var(--sky);padding:8px 0;gap:5px}#bk button{font-size:15px;padding:4px 9px}}
+</style>
+<section class="band" id="qz"><div class="in"><h2>填空練習，五組各十題</h2>
+<p>點一個空格，再點單字填進去。熟了以後換成「自己拼」，只會提示第一個字母。</p>
+<div class="qb" id="tb"></div><div class="qb"><button id="mo" type="button" aria-pressed="false">自己拼</button></div>
+<div class="qg" id="qg"><div id="bk"></div><ol id="qs"></ol></div>
+<p id="sc" aria-live="polite"></p>
+<div class="qb"><button id="ck" class="main" type="button">對答案</button><button id="rw" type="button">只重做錯的</button><button id="rs" type="button">整組重來</button><button id="c1" type="button">複製這組題目與答案</button><button id="c5" type="button">複製五組</button></div>
+<textarea id="cp" hidden readonly aria-label="題目與答案"></textarea></div></section>
+<script>
+{
+// ---------- drawing helpers ----------
+const R='#f2543d',Y='#ffcb3d',B='#2f6fde',N='#23234a',W='#fff',G='#3fa66b',P='#ffb3bf',L='#cfe8ff',C='#b9bdd0',O='#ff8a3d',V='#7c5cc4',T='#9a6240',K='#ffd9b8',D='#8a8fa8',M='#fff3d1';
+const r=(x,y,w,h,f,q=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${e}/>`,
+c=(x,y,q,f,e='')=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${e}/>`,
+el=(x,y,a,b,f,e='')=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${e}/>`,
+f=(d,k,e='')=>`<path d="${d}" fill="${k}" ${e}/>`,
+l=(d,k=N,w=3,e='')=>`<path d="${d}" fill="none" stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${e}/>`,
+x=(a,b,t,s=14,k=N,e='')=>`<text x="${a}" y="${b}" font-size="${s}" font-family="Fredoka,sans-serif" font-weight="600" text-anchor="middle" fill="${k}" ${e}>${t}</text>`,
+g=(a,b,s,i,o=0)=>`<g transform="translate(${a} ${b}) rotate(${o}) scale(${s})">${i}</g>`,
+bg=(k,gr)=>r(0,0,200,130,k)+(gr?r(0,106,200,24,gr):'');
+const mo={smile:'M-4 5q4 4 8 0',flat:'M-3 6h6',sad:'M-4 7q4-4 8 0'};
+const per=(a,b,o={})=>{const k=o.c||B;return g(a,b,o.s||1,
+ (o.l?o.l.map((p,i)=>l(`M${i?5:-5} 42L${p[0]} ${p[1]}`,N,7)).join(''):'')+
+ f('M-15 46V27q0-14 15-14t15 14V46z',k)+f('M4 13.500q11 2 11 13.500V46H6z',N,'opacity=".12"')+
+ (o.long?f('M-14 0q0-15 14-15t14 15v17h-6v-14h-16v14h-6z',o.h||N):'')+
+ c(0,0,12,o.k||K)+f('M-12.500 1q-1-15 12.500-15t12.500 15q-3-8-9-8-8 2-16 8z',o.h||N)+
+ c(-4,1,1.6,N)+c(4,1,1.6,N)+(o.m==='o'?el(0,7,2.500,3.200,N):l(mo[o.m||'smile'],N,1.8))+
+ (o.a||[]).map((p,i)=>l(`M${i?12:-12} 25L${p[0]} ${p[1]}`,k,7)+c(p[0],p[1],4,o.k||K)).join('')+(o.x||''))};
+const bub=(a,b,w,h,k=W)=>r(a,b,w,h,k,10),sun=(a,b,q)=>c(a,b,q,Y)+[...Array(8)].map((_,i)=>{const t=i*Math.PI/4,u=Math.cos(t),v=Math.sin(t);return l(`M${a+u*(q+5)} ${b+v*(q+5)}L${a+u*(q+11)} ${b+v*(q+11)}`,Y,4)}).join(''),
+cloud=(a,b,s,k=W)=>g(a,b,s,c(-12,2,10,k)+c(2,-5,14,k)+c(16,3,9,k)+r(-14,2,32,10,k,5)),
+star=(a,b,s,k=Y)=>g(a,b,s,f('M0-10Q1-1 10 0 1 1 0 10-1 1-10 0-1-1 0-10z',k)),
+house=(a,b,s,w,rf,o=0)=>g(a,b,s,r(-20,-26,40,26,w)+f('M-26-26L0-48 26-26z',rf)+r(-6,-15,12,15,N,2)+r(-16,-20,8,8,L)+r(9,-20,8,8,L),o),
+bulb=(a,b,s)=>g(a,b,s,c(0,0,14,Y)+r(-6,12,12,9,D,2)+l('M-4 2l4-4 4 4',O,2.500)),
+box=(a,b,s)=>g(a,b,s,r(-14,-11,28,22,T,2)+r(-3,-11,6,22,Y)),
+cross=(a,b,s,k=R)=>g(a,b,s,l('M-10-10L10 10M10-10L-10 10',k,6)),
+skull=(a,b,s,k=W)=>g(a,b,s,c(0,-2,11,k)+r(-6,5,12,9,k,2)+c(-4,-2,3,N)+c(4,-2,3,N)+l('M-2 9v4M2 9v4',N,1.500)),
+bin=(a,b,k,i)=>g(a,b,1,f('M-20 0h40l-4 42h-32z',k)+r(-23,-6,46,8,N,3)+i);
+const pics={
+witness:()=>bg('#5b4a99',N)+r(14,18,66,70,M,4)+per(47,48,{s:.85,c:R,m:'o',long:1,h:T})+r(14,18,66,70,'none',4,`stroke="${N}" stroke-width="5"`)+l('M66 52L128 58',Y,3,'stroke-dasharray="2 8"')+per(152,52,{c:N,h:N,m:'flat',l:[[-16,56],[14,58]],a:[[-22,34],[20,12]],x:r(-12,-4,24,8,N,3)+c(-4,0,2,W)+c(4,0,2,W)+c(26,14,14,T)+x(26,19,'$',15,Y)}),
+flee:()=>bg('#ffd7b0',T)+house(45,106,1.400,M,R)+f('M14 72q-6-24 10-38 2 14 10 16 2-24 18-34 0 20 10 28 6-6 6-14 12 20 2 42z',O)+f('M28 72q-2-12 8-20 4 8 10 4 6-6 6-12 10 14 2 28z',Y)+per(140,48,{c:B,m:'o',l:[[-22,50],[18,56]],a:[[-26,14],[24,12]]})+l('M88 50h18M84 64h18M92 78h16',W,4),
+disguise:()=>bg('#9fd6c4')+f('M50 130q4-36 50-36t50 36z',T)+c(100,66,34,K)+el(100,38,54,9,N)+f('M70 38q0-32 30-32t30 32z',N)+r(70,28,60,8,R)+c(85,62,12,N)+c(115,62,12,N)+l('M97 60h6',N,4)+c(100,74,8,'#f3a883')+f('M100 82q-10-6-24 6 14 6 24 0 10 6 24 0-14-12-24-6z',T)+l('M80 56l5-4M110 56l5-4',W,2),
+cunning:()=>bg('#bfe6c2',G)+per(-50,0)+g(66,52,1.200,f('M-30-34L-22-4H22L30-34 10-18h-20z',O)+f('M-28-12Q-24 22 0 34 24 22 28-12 14-22 0-20-14-22-28-12z',O)+f('M-27 0Q-20 24 0 34 20 24 27 0 12 2 0 18-12 2-27 0z',W)+l('M-17-3l10 3M17-3l-10 3',N,3)+c(-9,3,2.500,N)+c(12,3,2.500,N)+c(0,30,4,N)+l('M4 25q12 0 16-9',N,2.500))+g(156,82,1.100,el(0,0,20,15,W)+c(-14,-16,9,W)+f('M-23-16l-8 3 8 3z',Y)+f('M-18-25q4-7 8 0z',R)+c(-16,-17,1.500,N)+l('M-4 14v9M6 14v9',O,3))+f('M0 130V108q14-12 26 0 14-14 28 0 14-14 28 0 12-12 24 0v22z','#2b7d4e'),
+mislead:()=>bg('#ffe3a3',O)+r(66,20,8,88,T)+f('M22 26h70v20H22l-12-10z',W)+f('M50 54h74l12 10-12 10H50z',W)+x(58,41,'BEACH',14,B)+x(88,69,'BEACH',14,B)+per(164,62,{c:V,m:'flat',a:[[-22,18],[22,18]]})+x(164,40,'?',26,R),
+investigation:()=>bg('#e6dcc8')+[[22,112],[30,80],[62,88],[64,56]].map(([a,b])=>g(a,b,.85,el(0,0,7,12,T)+el(0,17,5,5,T),50)).join('')+l('M148 80L176 112',N,12)+c(122,50,36,W,`stroke="${N}" stroke-width="7"`)+g(122,46,1.900,el(0,0,7,12,T)+el(0,17,5,5,T)+l('M-5-4h10M-6 1h12M-5 6h10','#e6dcc8',1.500),50)+l('M100 38q6-12 16-14',L,4),
+evident:()=>bg(P,R)+per(78,54,{s:1.700,c:B,m:'flat',h:T,x:el(0,7,8,5,'#5e341d')+c(9,4,2,'#5e341d')+l('M-3 7h6',W,1.500)+c(-3,25,2.500,'#5e341d')+c(5,31,2,'#5e341d')})+g(154,84,1,el(0,20,34,6,W)+f('M-22 18V0q22-10 34 4l-6 5 6 4v5z','#5e341d')+r(-22,8,32,3,P)+c(20,17,2,'#5e341d')+c(26,14,1.500,'#5e341d'))+l('M128 34l-14 6M130 48h-14',W,3),
+offense:()=>bg('#ccd6ee','#6b6f8a')+c(38,42,24,W,`stroke="${R}" stroke-width="7"`)+x(38,51,'50',24)+r(35,68,6,40,D)+g(128,84,1.200,f('M-44 14V0q2-8 14-9l12-14h28q8 2 14 14 18 0 20 10v13z',R)+f('M-26-9l10-11h10v11zM-2-20h11q5 3 8 11H-2z',L)+c(-26,14,9,N)+c(24,14,9,N)+c(-26,14,4,C)+c(24,14,4,C))+r(96,14,66,28,N,6)+x(129,35,'120',22,Y)+l('M58 82h14M54 94h16',W,4),
+conscience:()=>bg('#d9ccf5')+per(100,62,{s:1.600,c:Y,m:'flat',h:T})+g(40,46,1,f('M-10 4q-22-14-20 8 8 8 20 2zM10 4q22-14 20 8-8 8-20 2z',W)+f('M-12 34L-4 8h8l8 26z',W)+c(0,0,9,K)+el(0,-14,9,3,'none',`stroke="${O}" stroke-width="3"`)+c(-3,0,1.300,N)+c(3,0,1.300,N)+l('M-3 3q3 3 6 0',N,1.500))+g(160,46,1,f('M-12 34L-4 8h8l8 26z',R)+c(0,0,9,R)+f('M-8-5l-3-9 8 5zM8-5l3-9-8 5z',N)+l('M-5-2l4 2M5-2l-4 2M-3 4q4 3 6-1',N,1.500)+l('M18 34V4M12 4v6q6 4 12 0V4',N,2.500))+l('M56 60l14 6M144 60l-14 6',N,2.500,'stroke-dasharray="1 6"'),
+fatal:()=>bg('#c9d9c0','#5d7a4d')+f('M64 108q8-20 4-44h26q-4 24 4 44z',M)+f('M28 68Q32 18 82 18t54 50q-54 12-108 0z',R)+c(60,46,7,W)+c(88,34,6,W)+c(108,54,7,W)+c(82,58,4,W)+r(163,82,5,28,T)+r(140,40,52,46,N,5)+skull(166,60,1.300),
+constitution:()=>bg('#cfe3f7','#8fb08a')+f('M30 44L100 10l70 34z',W)+r(30,44,140,9,C)+[42,68,94,120,146].map(a=>r(a,53,12,46,W)+r(a+8,53,4,46,C)).join('')+r(24,98,152,10,C)+g(100,82,1,r(-30,-28,60,64,M,3,`stroke="${T}" stroke-width="3"`)+x(0,-12,'憲法',14,R)+l('M-20-2h40M-20 8h40M-20 18h24',T,2.500)+c(16,24,8,R)+star(16,24,.6,Y)),
+forbid:()=>bg('#ffe9e4')+r(80,26,40,78,N,7)+r(84,34,32,58,L)+c(100,98,3,W)+c(100,65,52,'none',`stroke="${R}" stroke-width="11"`)+l('M64 28L136 102',R,11),
+demand:()=>bg('#ffd48a')+per(62,48,{s:1.300,c:R,m:'o',a:[[-22,2],[34,40]],x:l('M-8-5l6 3M8-5l-6 3',N,2)})+per(158,54,{c:G,m:'flat'})+r(0,98,200,32,T)+r(0,98,200,6,N,0,'opacity=".25"')+bub(94,10,56,30)+f('M100 36l-8 14 18-10z',W)+x(122,31,'$ !!',19,R)+l('M112 82l6-8M118 92l10-3M98 80l-2-9',W,3)+r(146,92,24,5,W),
+absolute:()=>bg('#bfe0ff')+c(100,65,50,W)+c(100,65,42,B)+f('M100 23a42 42 0 0 1 0 84z','#1f55b5')+x(100,75,'100%',30,W)+star(34,30,1.100)+star(170,100,1.100)+star(166,26,.7),
+dominant:()=>bg('#e4d3f7','#6a4fae')+[24,52,148,176].map(a=>g(a,106,1,c(0,-26,8,C)+f('M-6-18h12l4 14h-20z',C)+r(-12,-5,24,6,D,2))).join('')+g(100,106,1.150,f('M-14-12q8-22 4-44h20q-4 22 4 44z',Y)+f('M0-44h10q-4 22 4 32H4z',O)+r(-20,-13,40,13,O,3)+f('M-18-58l-4-24 12 10 10-16 10 16 12-10-4 24z',Y)+c(0,-68,4,R)+r(-18,-60,36,6,O,2)),
+cease:()=>bg('#d5dbe6','#8a8fa8')+r(92,58,90,50,'#7a6f8f')+f('M92 58l22-18v18l22-18v18l22-18v18z','#5c5273')+r(162,16,14,44,'#5c5273')+[102,126,150].map(a=>r(a,72,14,12,N)).join('')+r(45,66,6,46,N)+f('M34 12h28l20 20v28l-20 20H34L14 60V32z',R)+f('M36 17h24l17 17v24l-17 17H36L19 58V34z','none',`stroke="${W}" stroke-width="3"`)+x(48,53,'STOP',18,W),
+procedure:()=>bg('#d2f0e3')+[[34,B,1],[100,O,2],[166,R,3]].map(([a,k,n])=>c(a,42,22,k)+x(a,51,n,25,W)+r(a-24,76,48,36,W,6)).join('')+l('M61 42h13M69 36l6 6-6 6M127 42h13M135 36l6 6-6 6',N,4)+f('M34 82q12 14 0 22-12-8 0-22z',B)+r(90,86,20,20,P,5)+r(96,80,8,6,N)+l('M154 94l8 8 16-16',G,5),
+dismiss:()=>bg('#ffe0d6','#c98b78')+per(50,52,{s:1.300,c:V,m:'flat',a:[[-20,38],[34,8]],x:l('M-7 0h6M3 0h6',N,2)})+bulb(118,34,1.100)+l('M134 28q26 4 28 28M154 50l8 8 7-10',N,3,'stroke-dasharray="5 6"')+f('M140 72h44l-5 40h-34z',D)+r(136,66,52,8,N,3)+l('M152 82l2 22M162 82v22M172 82l-2 22',N,2.500),
+barrier:()=>bg('#cdeaf5','#6fae8d')+r(88,14,26,96,'#c96a4b')+[0,1,2,3,4,5,6,7].map(i=>l(`M88 ${26+i*12}h26M${i%2?96:106} ${14+i*12}v12`,'#8f4530',2)).join('')+per(40,66,{c:Y,m:'flat',h:T,long:1})+per(162,66,{c:B,m:'flat'})+bub(14,14,56,28)+x(42,34,'Hello?',15)+f('M36 40l4 10 8-10z',W)+bub(130,14,56,28)+x(158,34,'你好？',15)+f('M154 40l6 10 6-10z',W),
+eliminate:()=>bg('#fff0b8')+r(48,8,104,114,W,6,`stroke="${N}" stroke-width="3"`)+['A','B','C','D'].map((t,i)=>c(68,26+i*26,9,i==1?G:C)+x(68,31+i*26,t,13,W)+l(`M86 ${26+i*26}h50`,i==1?G:C,5)).join('')+[0,2,3].map(i=>l(`M58 ${26+i*26}h84`,R,4)).join('')+g(168,60,1,r(-7,-34,14,50,Y)+f('M-7 16h14L0 32z',K)+f('M-3 25h6l-3 7z',N)+r(-7,-42,14,10,P,3),30),
+indicate:()=>bg('#dbeeff')+r(76,14,112,86,W,6,`stroke="${N}" stroke-width="3"`)+[[88,30],[110,42],[132,54]].map(([a,h],i)=>r(a,92-h,14,h,[C,C,C][i],2)).join('')+r(154,26,16,66,R,2)+per(36,62,{s:1.200,c:G,h:T,long:1,a:[[-18,40],[46,-6]]})+l('M96 52L142 30M132 28l11 1-5 10',B,4),
+indication:()=>bg('#e9f3d2','#b98d63')+f('M76 82h48l-7 34H83z',O)+r(72,76,56,10,R,3)+l('M100 76Q98 46 104 24',G,5)+[[78,56,-40],[126,60,40],[84,34,-60],[124,36,60]].map(([a,b,o])=>g(a,b,1,el(0,0,8,18,Y)+l('M0-12v24',O,2),o)).join('')+el(104,20,7,12,G)+g(150,102,1,el(0,0,7,15,Y),80)+x(166,50,'!',44,R),
+apparent:()=>bg('#d8d2f5')+per(100,72,{s:2.200,c:W,h:'none',m:'o',x:f('M-3-11q2-8 6-3',T)+l('M-8-3l5-2.500M8-3l-5-2.500',N,1.800)+f('M-9 3q-5 8 0 9 5-1 0-9zM9 3q5 8 0 9-5-1 0-9z',B)})+x(38,56,'?',40,V)+x(164,46,'?',30,V)+x(172,92,'?',40,V),
+vague:()=>bg('#c4ccd8')+g(100,52,1.500,'<g opacity=".28">'+c(-5,0,13,N)+c(5,0,13,N)+c(0,3,13,N)+f('M-24 50q0-36 24-36t24 36z',N)+f('M-18 50q0-34 24-34t18 34z',N)+'</g>')+cloud(40,88,1.700,'#e6eaf0')+cloud(158,94,1.800,'#e6eaf0')+cloud(96,126,1.900,'#eef1f5')+cloud(150,28,1,'#dfe4ec')+x(100,62,'?',34,W),
+distinct:()=>r(0,0,100,65,P)+r(100,0,100,65,'#6fc3f5')+r(0,65,100,65,'#ffd9a0')+r(100,65,100,65,'#e8f1fb')+[0,72,144,216,288].map(o=>`<g transform="translate(50 32) rotate(${o})">${el(0,-13,8,11,W)}</g>`).join('')+c(50,32,6,Y)+sun(150,32,14)+g(50,97,1.300,f('M0-20q22 14 0 38-22-24 0-38z',R)+l('M0-10v34M0 4l7-6M0 10l-7-6',T,2),25)+[0,60,120].map(o=>`<g transform="translate(150 97) rotate(${o})">${l('M0-24v48M-6-20l6 6 6-6M-6 20l6-6 6 6',B,3.500)}</g>`).join('')+l('M100 0v130M0 65h200',W,5),
+distinctive:()=>bg('#d7ecf9','#8fc09a')+house(28,106,.9,'#dfe2ea',C)+house(172,106,.9,'#dfe2ea',C)+house(100,106,1.700,Y,R)+star(56,28,.9,O)+star(148,34,.9,O),
+classify:()=>bg('#f1e4c9','#c9b48a')+[[36,B],[100,G],[164,O]].map(([a,k])=>bin(a,68,k,'')).join('')+g(36,36,1,r(-6,-14,12,28,L,4)+r(-4,-20,8,7,B))+g(100,36,1,r(-14,-16,28,32,W,2)+l('M-8-8h16M-8 0h16M-8 8h10',C,2.500))+g(164,36,1,r(-10,-15,20,30,C,3)+r(-10,-6,20,12,R))+[36,100,164].map(a=>l(`M${a-6} 82h12M${a} 76v18M${a-6} 88l6 7 6-7`,W,3)).join(''),
+refer:()=>bg('#ffd9a8')+f('M100 34Q70 18 22 28v78q48-8 78 6 30-14 78-6V28Q130 18 100 34z',W,`stroke="${N}" stroke-width="3"`)+l('M100 34v78',N,3)+l('M36 46q28-4 50 4M36 60q28-4 50 4M36 74q28-4 50 4',C,4)+r(116,40,46,20,Y,3)+x(139,55,'p. 20',14)+l('M116 74q22-6 46-2M116 88q22-6 46-2',C,4)+l('M74 82q20 22 42-22M106 62l11-4 3 11',R,4),
+constitute:()=>bg('#d9f0ea')+[...Array(10)].map((_,i)=>per(24+(i%5)*38,24+(i>4?56:0),{s:.85,c:i<6?R:'#a9b0c4',long:i<6,h:i<6?T:D})).join('')+r(66,54,68,22,N,11)+x(100,70,'6 / 10',16,Y),
+overlook:()=>bg('#ffd1da','#e58aa0')+r(28,52,144,56,W,8)+f('M28 60q0-8 8-8h128q8 0 8 8v8q-9 12-18 0-9 12-18 0-9 12-18 0-9 12-18 0-9 12-18 0-9 12-18 0-9 12-18 0-9 12-18 0z',R)+x(100,97,'HAPPY <tspan fill="'+R+'">BRITH</tspan>DAY',16)+[60,100,140].map(a=>r(a-3,30,6,22,B)+f(`M${a} 14q8 10 0 15-8-5 0-15z`,O)).join('')+l('M100 102q12 5 24 0 12 5 22 0',R,2),
+'weather broadcast':()=>bg('#e2d6f3','#b39ad6')+l('M80 14L100 28 124 8',N,4)+r(18,26,164,84,N,10)+r(26,34,148,68,'#7cc4f5',4)+f('M54 42q14 0 14 18-2 26-14 36-14-14-12-34 2-16 12-20z',G)+sun(96,56,8)+cloud(98,84,.7)+per(146,58,{s:.95,c:R,a:[[-32,6],[16,42]]})+r(52,110,16,8,N)+r(132,110,16,8,N),
+forecast:()=>bg('#bfe3f7')+r(20,18,160,96,W,10)+r(20,18,160,22,R,10)+r(20,32,160,8,R)+['Fri','Sat','Sun'].map((t,i)=>x(48+i*52,34,t,14,W)).join('')+l('M74 46v60M126 46v60',C,2)+sun(48,68,9)+cloud(98,66,.8,D)+l('M90 82l-3 9M100 82l-3 9M110 82l-3 9',B,3)+cloud(150,64,.8,C)+f('M152 74l-10 14h8l-4 12 14-17h-8l5-9z',Y)+x(48,104,'26°',14)+x(98,106,'19°',14)+x(150,112,'18°',12),
+destruction:()=>bg('#e0d0c4','#8c7566')+house(70,104,1.700,M,R,-14)+l('M66 34l8 14-8 10 10 14-6 14',N,4)+[[130,100,14],[152,102,18],[176,104,12],[142,90,10],[112,108,9]].map(([a,b,s])=>g(a,b,1,r(-s/2,-s/2,s,s,D,2),s*9)).join('')+l('M128 82l34-16M160 88l24-20',T,6)+cloud(150,34,1.100,'#bfae9f')+l('M0 114l22-6 14 10 26-8 20 12 24-8',N,3),
+hardship:()=>bg('#9fb0c6')+f('M0 130V116L200 40v90z','#5f6b80')+per(106,34,{c:Y,m:'sad',l:[[-14,56],[14,48]],a:[[-22,16],[-16,30]]})+g(68,30,.95,c(0,0,24,T)+c(6,6,18,N,'opacity=".15"')+l('M-20-8L18 12M-14 16L12-18',Y,3))+[[20,14],[40,54],[130,12],[156,30],[182,10],[24,84],[140,46]].map(([a,b])=>l(`M${a} ${b}l-4 12`,W,3)).join(''),
+exposure:()=>bg('#8fd0f7','#ffe0a0')+sun(44,38,22)+l('M78 46l22 8M72 62l22 14M62 74l14 20',Y,6)+per(146,56,{s:1.450,c:B,k:'#f58d76',m:'sad',h:T,x:f('M9-10q5 7 0 9-5-2 0-9z',W)})+g(92,102,1,r(-7,-14,14,24,W,3)+r(-5,-20,10,7,O)+x(0,1,'SPF',7,O)),
+device:()=>bg('#dcd6f7')+r(20,34,82,60,N,6)+r(26,40,70,48,L)+f('M10 94h102l-6 10H16z',D)+r(124,22,36,66,N,7)+r(128,30,28,48,Y)+c(142,83,2.500,W)+r(170,58,14,54,R,4)+r(163,72,28,28,N,7)+r(167,76,20,20,L,3)+l('M177 80v6l5 3',N,2),
+devise:()=>bg('#fff0c2',T)+per(50,56,{s:1.250,c:G,long:1,h:N,a:[[-20,38],[34,22]]})+bulb(50,20,.8)+g(136,68,1,r(-46,-42,92,76,B,4)+l('M-32 18L-10-4 8 8 28-22',W,3)+c(-32,18,5,Y)+c(-10,-4,5,Y)+c(8,8,5,Y)+star(30,-24,1.100,Y)+l('M-34-28h24M-34-20h14',L,3)),
+distribution:()=>bg('#cfeedd')+box(100,64,1.900)+[[24,24],[176,24],[24,88],[176,88]].map(([a,b],i)=>per(a,b,{s:.8,c:[R,B,O,V][i],long:i%2})).join('')+[['M72 48L50 36','M58 34l-9 1 4 8'],['M128 48L150 36','M142 34l9 1-4 8'],['M72 80L50 92','M53 84l-4 8 9 2'],['M128 80L150 92','M147 84l4 8-9 2']].map(p=>l(p.join(''),N,4)).join(''),
+alternative:()=>bg('#bfe3a8')+l('M100 140V78L52 -10','#6b6f8a',30)+l('M100 84L156 -10','#6b6f8a',30)+l('M100 126V88M112 66L146 10',W,3,'stroke-dasharray="9 9"')+g(72,34,1,r(-28,-8,56,16,W,2)+f('M-28-8h10l-8 16h-2zM-8-8h12L-4 8h-12zM14-8h12L18 8H6z',R)+r(-22,8,5,12,N)+r(17,8,5,12,N),-6)+r(156,62,38,30,B,4)+l('M166 84V74h16M176 68l7 6-7 6',W,4)+r(173,92,5,24,D),
+charm:()=>bg('#ffc9d4')+per(100,58,{s:1.700,c:R,long:1,h:T,a:[[-20,40],[22,8]],x:c(9,-10,4,Y)+c(-8,5,2,P)+c(8,5,2,P)})+g(142,62,1,[0,72,144,216,288].map(o=>`<g transform="rotate(${o})">${el(0,-9,5,7,W)}</g>`).join('')+c(0,0,5,Y))+[[34,30,1.300],[166,26,1.300],[52,70,.8],[174,98,.9],[24,102,.7]].map(a=>star(...a,W)).join('')+f('M60 24q-8-10-13 0 0 7 13 15 13-8 13-15-5-10-13 0z',R),
+acquaintance:()=>bg('#d6ecc6','#a9b0a0')+per(36,56,{c:B,l:[[-6,60],[6,60]],a:[[-16,42],[24,2]]})+per(164,56,{c:O,long:1,h:T,l:[[-6,60],[6,60]],a:[[-24,2],[16,42]]})+bub(54,14,34,24)+x(71,31,'Hi!',15)+bub(112,14,34,24)+x(129,31,'Hi!',15)+l('M68 96h64M76 90l-8 6 8 6M124 90l8 6-8 6',N,3),
+associate:()=>bg('#f7d0b8')+g(46,66,1.200,f('M-20-10h40l-6 40h-28z',W)+f('M-12-10h8l1 40h-6zM4-10h8l-3 40h-6z',R)+[[-14,-16],[-4,-22],[7,-20],[15,-14],[0,-13]].map(a=>c(...a,8,M)).join('')+[[-14,-16],[7,-20],[0,-13]].map(a=>c(...a,3,Y)).join(''))+l('M80 64h38',N,4,'stroke-dasharray="2 8"')+c(99,64,11,Y)+l('M94 64h10M99 59v10',N,3)+g(154,68,1.200,r(-26,-10,52,38,N,3)+g(0,-16,1,r(-26,-6,52,11,N,2)+f('M-20-6h9l-6 11h-9zM-2-6h9L1 5h-9zM16-6h9l-6 11h-9z',W),-8)+f('M-6 0l16 9-16 9z',W)),
+assure:()=>bg('#c9e6f5','#8fb7cf')+per(66,60,{s:1.250,c:G,a:[[-20,36],[46,22]]})+per(136,64,{s:1.200,c:P,m:'sad',long:1,h:T})+bub(84,8,40,32)+f('M88 36l-6 12 16-8z',W)+l('M94 24l7 7 13-14',G,5),
+intention:()=>bg('#e7dcf8','#a88fd0')+per(44,66,{s:1.200,c:R,m:'smile'})+c(74,46,4,W)+c(84,38,6,W)+el(142,46,52,40,W)+c(142,46,30,R)+c(142,46,21,W)+c(142,46,12,R)+c(142,46,4,W)+l('M142 46L176 20M170 16l6 4 6-1',N,4),
+preoccupied:()=>bg('#cfd3ea','#9aa0c4')+per(100,78,{s:1.300,c:B,m:'flat',h:T,x:l('M-6-1h5M3-1h5',N,2)})+el(100,30,90,28,W)+c(62,60,4,W)+[[34,'A+'],[166,'$']].map(([a,t])=>x(a,38,t,20,R)).join('')+c(72,30,13,L,`stroke="${N}" stroke-width="3"`)+l('M72 23v7h6',N,3)+r(94,17,22,27,M,2)+l('M98 24h14M98 30h14M98 36h8',T,2)+x(138,40,'?',28,V),
+disgust:()=>bg('#e4e8b0','#b5b96a')+per(62,56,{s:1.700,c:V,k:'#b7d98a',h:N,m:'flat',a:[[-16,44],[18,16]],x:l('M-8 0l6 2-6 1M8 0l-6 2 6 1',N,1.600)+el(0,10,3.500,5,R)})+g(156,84,1.250,f('M-20-10h14l8 10q14 2 18 10v6h-40z',R)+r(-21,14,42,5,W,2)+l('M-2-2l6-4M4 3l6-4',W,2))+l('M136 56q-6-8 0-14t0-14M154 54q-6-8 0-14t0-14M172 60q-6-8 0-14t0-14','#7f9a3a',4),
+complicate:()=>bg('#ffe2c4')+c(24,65,13,G)+x(24,71,'A',16,W)+c(176,65,13,R)+x(176,71,'B',16,W)+l('M37 65h22C90 65 60 20 92 22s50 60 14 78-60-40-20-58 70 24 40 46-80 0-58-34 60-42 66 0-30 60-10 34 6-23 39-23',N,4),
+capacity:()=>bg('#d3dbe8','#8790a8')+r(34,30,132,80,'#5c6480',4)+r(42,38,116,72,M)+[[60,68,R],[86,64,B],[114,64,G],[140,68,O]].map(([a,b,k],i)=>per(a,b,{s:.95,c:k,m:'flat',long:i%2,h:i%2?T:N})).join('')+[[73,80,V],[100,78,Y],[127,80,P]].map(([a,b,k],i)=>per(a,b,{s:.95,c:k,m:'flat',h:i==1?T:N})).join('')+r(0,110,200,20,'#8790a8')+r(70,8,60,18,N,4)+x(100,22,'MAX 7',14,Y)
+};
+pics.dismissed=pics.dismiss;
+const pic=w=>`<svg viewBox="0 0 200 130" role="img" aria-label="插圖">${pics[w]()}</svg>`;
+// ---------- words: word|IPA|pos|meaning|hook|collocations (en=zh;)|example|translation|note ----------
+const GS=[
+{t:'偵探辦案',s:'一個案子從頭看到尾：有人目擊、有人逃跑、有人說謊',d:`witness|ˈwɪtnəs|n. / v.|目擊者；親眼看見|窗邊的人親眼看到小偷。wit 是「知道」，看到所以知道。|a *witness* to the accident=車禍的目擊者;an *eyewitness*=親眼看到的人;*witness* a crime=目擊犯罪|She was the only *witness* to the accident.|她是那場車禍唯一的目擊者。|
+flee|fli|v.|逃離|房子失火，人拔腿就跑。三態：flee, fled, fled。|*flee* the scene=逃離現場;*flee* the country=逃到國外;*flee* from danger=逃離危險|People *fled* their homes when the fire broke out.|火災發生時，居民紛紛逃離家園。|別和 flea（跳蚤）搞混，兩個字發音一樣。
+disguise|dɪsˈɡaɪz|n. / v.|偽裝，喬裝|帽子、墨鏡、假鬍子，誰都認不出來。|in *disguise*=喬裝打扮;*disguise* oneself as=假扮成;a blessing in *disguise* (something good that looked bad at first)=因禍得福|Losing that job was a blessing in *disguise*.|丟了那份工作，反而是因禍得福。|
+cunning|ˈkʌnɪŋ|adj.|狡猾的|狐狸瞇著眼打量那隻雞。和 can 同源，本來是「很會」，後來變成「很會算計」。|a *cunning* plan (a sneaky plan)=狡猾的計畫;a *cunning* trick=狡猾的把戲;as *cunning* as a fox=像狐狸一樣狡猾|He came up with a *cunning* plan to get out of doing the dishes.|他想出一個狡猾的計畫來逃避洗碗。|
+mislead|ˌmɪsˈlid|v.|誤導|兩個路牌指相反方向，都寫海灘。mis（錯）+ lead（帶領）。三態：mislead, misled, misled。|*mislead* the public=誤導大眾;*mislead* sb into V-ing=誤導某人去做;a *misleading* ad=誤導人的廣告|The ad *misled* people into thinking the course was free.|那則廣告讓大家誤以為課程是免費的。|
+investigation|ɪnˌvɛstəˈɡeʃən|n.|調查|放大鏡下的腳印。vestig 是「足跡」，順著足跡查下去。|under *investigation*=調查中;carry out an *investigation*=進行調查;an *investigation* into=針對……的調查|The case is still under *investigation*.|這個案子還在調查中。|動詞 investigate。後面的介系詞用 into。
+evident|ˈɛvədənt|adj.|明顯的|嘴邊都是巧克力，誰吃的一看就知道。vid 是「看」，同 video。|It is *evident* that...=很明顯……;*evident* to everyone=大家都看得出來;clearly *evident*=顯而易見|It was *evident* that he had eaten the cake.|蛋糕很明顯是他吃的。|名詞 evidence（證據）不可數。
+offense|əˈfɛns|n.|違法行為；冒犯|限速 50，他開 120。犯法是 offense，讓人不舒服也是 offense。|a traffic *offense*=交通違規;commit an *offense*=犯法;No *offense*, but... (Don't take this the wrong way, but...)=無意冒犯，不過……|No *offense*, but I think the blue one looks better on you.|沒有別的意思，不過我覺得藍色那件比較適合你。|英式拼法 offence。動詞 offend。
+conscience|ˈkɑnʃəns|n.|良心|肩上的天使和惡魔在拉扯。拼字可以記 con + science。|a guilty *conscience*=良心不安;a clear *conscience*=問心無愧;on one's *conscience*=使某人良心不安|He had a guilty *conscience* about lying to his mom.|他對媽媽說謊，心裡很過意不去。|別和 conscious（有意識的）搞混。
+fatal|ˈfetl|adj.|致命的；後果嚴重的|漂亮的紅菇旁邊立著骷髏牌。fate（命運）+ al，要命的。|a *fatal* accident=死亡車禍;a *fatal* mistake=致命的錯誤;prove *fatal* (turn out to be deadly)=結果致命|Some wild mushrooms can be *fatal* if you eat them.|有些野菇吃了會致命。|`},
+{t:'規則與權力',s:'誰說了算？什麼不能做？照什麼步驟來？',d:`constitution|ˌkɑnstəˈtuʃən|n.|憲法；體質|政府大樓前的那份根本大法。stitut 是「立」，立國的基礎。|under the *constitution*=依據憲法;amend the *constitution*=修憲;a strong *constitution*=體質強健|The right to vote is protected by the *constitution*.|投票權受憲法保障。|
+forbid|fɚˈbɪd|v.|禁止|紅圈一槓，不准用手機。三態：forbid, forbade, forbidden。|*forbid* sb to V=禁止某人做;strictly *forbidden*=嚴格禁止;*forbid* sb from V-ing=禁止某人做|My parents *forbid* me to use my phone at dinner.|我爸媽不准我吃晚餐時用手機。|
+demand|dɪˈmænd|v. / n.|強烈要求；需求|拍桌子要求退錢。mand 是「命令」，同 command。|*demand* an apology=要求道歉;in *demand*=很搶手;meet the *demand*=滿足需求|She *demanded* that the store give her a refund.|她要求店家退錢給她。|demand that 後面的動詞用原形，所以是 give，不是 gives。
+absolute|ˈæbsəˌlut|adj.|絕對的，完全的|圓餅圖 100% 塗滿，沒有例外。|*absolute* silence=一片寂靜;an *absolute* must (something you have to do)=非做不可的事;*absolute* trust=完全的信任|The room was in *absolute* silence during the test.|考試時教室裡一片寂靜。|副詞 absolutely，口語也用來說「當然！」
+dominant|ˈdɑmənənt|adj.|主導的，占優勢的|棋盤上最大的國王。domin 是「主人」。|a *dominant* role=主導的角色;the *dominant* language=主要語言;one's *dominant* hand=慣用手|I broke my *dominant* hand, so I couldn't write for weeks.|我慣用手骨折了，好幾個星期沒辦法寫字。|動詞 dominate。
+cease|sis|v.|停止|STOP 牌後面，工廠煙囪不再冒煙。比 stop 正式。|*cease* production=停產;*cease* to exist=不復存在;never *cease* to amaze me (always surprise me)=總是讓我驚嘆|The factory *ceased* production last year.|那家工廠去年停產了。|唸 /sis/，結尾不是 /z/。別和 seize /siz/（抓住）搞混。
+procedure|prəˈsidʒɚ|n.|程序，步驟|1、2、3 照順序做。來自 proceed（往前進行）。|follow the *procedure*=照程序來;a safety *procedure*=安全程序;a medical *procedure*=醫療處置|Just follow the *procedure*, and you'll be fine.|照步驟做就不會有問題。|
+dismiss|dɪsˈmɪs|v.|不予理會；解僱；解散|點子直接被揮進垃圾桶。dis（離開）+ miss（送），把它送走。|*dismiss* an idea=否決想法;be *dismissed* from a job (be fired)=被解僱;Class *dismissed*.=下課。|She *dismissed* the rumor as nonsense.|她認為那個謠言是胡說八道，不予理會。|三個意思都是「送走」：送走想法、送走員工、送走學生。
+barrier|ˈbærɪɚ|n.|障礙；屏障|牆擋在中間，兩個人語言不通。字裡有 bar（橫木）。|a language *barrier*=語言隔閡;break down *barriers*=打破隔閡;a *barrier* to success=成功的阻礙|We became good friends despite the language *barrier*.|雖然語言不通，我們還是成了好朋友。|a barrier to 的 to 是介系詞。
+eliminate|ɪˈlɪməˌnet|v.|排除，消除；淘汰|把錯的選項一個個劃掉。limin 是「門檻」，趕出門外。|*eliminate* the wrong answers=刪去錯誤答案;*eliminate* the risk of=消除……的風險;be *eliminated* from (be knocked out of)=從比賽中淘汰|Our team was *eliminated* in the first round.|我們隊在第一輪就被淘汰了。|`},
+{t:'看出線索',s:'清楚還是模糊？相同還是不同？怎麼判斷、怎麼分類',d:`indicate|ˈɪndəˌket|v.|顯示，指出|手指著圖表：數字上升了。dic 是「說」，圖表會說話。|*indicate* that...=顯示……;research *indicates* that...=研究顯示……;clearly *indicate*=清楚顯示|The results *indicate* that sleep affects memory.|結果顯示睡眠會影響記憶力。|
+indication|ˌɪndəˈkeʃən|n.|跡象|葉子變黃，是植物出狀況的跡象。indicate 的名詞。|a clear *indication* of=……的明顯跡象;give no *indication*=沒有透露跡象;There is every *indication* that... (All the signs show that...)=種種跡象顯示……|Yellow leaves can be an *indication* of too much water.|葉子變黃可能是澆太多水的跡象。|
+apparent|əˈpærənt|adj.|明顯的；表面上的|寶寶大哭，旁邊全是問號：看不出原因。和 appear（看起來）同源。|for no *apparent* reason=沒來由地;It is *apparent* that...=很明顯……;become *apparent*=變得明顯|The baby started crying for no *apparent* reason.|寶寶沒來由地哭了起來。|和 evident 意思相近，但 evident 強調有憑有據，apparent 也可能只是「看起來」。副詞 apparently 是「聽說、看來」。
+vague|veɡ|adj.|模糊的，含糊的|霧裡的人影，看不清是誰。|a *vague* memory=模糊的記憶;a *vague* answer=含糊的回答;I haven't the *vaguest* idea. (I have no idea.)=我完全不知道。|I asked when he'd be back, but he gave me a *vague* answer.|我問他什麼時候回來，他回答得很含糊。|唸 /veɡ/，字尾 ue 不發音。
+distinct|dɪˈstɪŋkt|adj.|截然不同的；清楚的|四格四個季節，一格一個樣，分得清清楚楚。|four *distinct* seasons=四季分明;be *distinct* from=和……不同;a *distinct* smell of=明顯的……味道|Japan has four *distinct* seasons.|日本四季分明。|distinct 是「彼此分得開」。
+distinctive|dɪˈstɪŋktɪv|adj.|獨特的，有特色的|一排灰房子裡，那棟紅屋頂一眼就認出來。|a *distinctive* voice=有特色的嗓音;a *distinctive* style=獨特的風格;a *distinctive* feature=特色|You can't miss the house because of its *distinctive* red roof.|那棟房子的紅屋頂很特別，你一定找得到。|distinctive 是「有特色，好認」。
+classify|ˈklæsəˌfaɪ|v.|分類|瓶子、紙、罐子各進各的桶。class（類別）+ ify（使成為）。|*classify* A as B=把 A 歸為 B;*classify* sth by size=依大小分類;*classified* information=機密資料|Tomatoes are *classified* as a fruit.|番茄被歸類為水果。|
+refer|rɪˈfɝ|v.|參考；提到；轉介|箭頭帶你翻到第 20 頁。re（回）+ fer（帶），把你帶回去看。|*refer* to page 20=參考第 20 頁;*refer* to A as B=稱 A 為 B;*refer* sb to a specialist=把某人轉介給專科醫生|You can *refer* to your notes during the talk.|演講時你可以看筆記。|過去式要雙寫 r：referred。名詞 reference。
+constitute|ˈkɑnstəˌtut|v.|構成，占|十個人裡有六個穿紅衣，紅衣的占六成。con（一起）+ stitut（立），一起組成。|*constitute* 60 percent of=占……的 60%;*constitute* a threat=構成威脅;*constitute* a crime=構成犯罪|Women *constitute* 60 percent of our staff.|我們的員工有六成是女性。|主詞是「部分」，受詞是「整體」，不用進行式。
+overlook|ˌovɚˈlʊk|v.|忽略，沒注意到；俯瞰|蛋糕上的 BIRTHDAY 拼錯了，沒人發現。眼睛從上面 over 過去。|*overlook* a mistake=沒注意到錯誤;*overlook* the fact that...=忽略……的事實;a room *overlooking* the sea=能看到海的房間|We *overlooked* a spelling mistake on the cake.|我們沒注意到蛋糕上有個字拼錯了。|`},
+{t:'天氣、災難與對策',s:'天氣來了，災難發生了，大家怎麼想辦法',d:`weather broadcast|ˈwɛðɚ ˌbrɔdkæst|n.|氣象播報|主播站在電視裡的地圖前。broad（廣）+ cast（投），把消息播送出去。|watch the *weather broadcast*=看氣象播報;the evening *weather broadcast*=晚間氣象;a live *broadcast*=現場直播|We watched the *weather broadcast* before the typhoon hit.|颱風來之前，我們看了氣象播報。|日常口語更常說 weather forecast 或 weather report。
+forecast|ˈfɔrˌkæst|n. / v.|預報，預測|星期五晴、星期六雨、星期日打雷，提前告訴你。fore（預先）+ cast（投）。|the weather *forecast*=天氣預報;*forecast* rain=預報會下雨;an economic *forecast*=經濟預測|The *forecast* says it's going to rain all weekend.|氣象預報說整個週末都會下雨。|過去式常用 forecast，也可以用 forecasted。
+destruction|dɪˈstrʌkʃən|n.|破壞，毀滅|地震後裂開的房子。de（向下）+ struct（建造），蓋好的倒下來。|cause *destruction*=造成破壞;the *destruction* of the forest=森林的破壞;widespread *destruction*=大範圍的破壞|The typhoon left a trail of *destruction* behind it.|颱風所到之處一片狼藉。|動詞 destroy，反義 construction。
+hardship|ˈhɑrdʃɪp|n.|艱難，困苦|風雨中背著重物上坡。hard（艱難）+ ship（狀態），同 friendship。|financial *hardship*=經濟困難;go through *hardship*=經歷苦日子;overcome *hardship*=克服困境|My grandparents went through a lot of *hardship* when they were young.|我爺爺奶奶年輕時吃了很多苦。|
+exposure|ɪkˈspoʒɚ|n.|暴露；接觸|沒擦防曬，曬到紅通通。ex（外）+ pos（放），放到外面。|*exposure* to the sun=日曬;*exposure* to English=接觸英文;media *exposure*=媒體曝光|Kids need as much *exposure* to English as possible.|孩子需要盡量多接觸英文。|動詞片語 be exposed to。
+device|dɪˈvaɪs|n.|裝置，設備|筆電、手機、手錶都是。字尾 ice 是名詞，跟 advice 一樣。|an electronic *device*=電子裝置;a mobile *device*=行動裝置;a safety *device*=安全裝置|Please turn off all electronic *devices* before takeoff.|起飛前請關閉所有電子裝置。|
+devise|dɪˈvaɪz|v.|想出，設計出|燈泡亮了，藍圖畫好了。字尾 ise 是動詞，跟 advise 一樣。|*devise* a plan (come up with a plan)=想出計畫;*devise* a way to V=想出辦法;*devise* a method=設計方法|We need to *devise* a better way to save water.|我們得想出更好的省水方法。|device 唸 /s/，devise 唸 /z/。
+distribution|ˌdɪstrəˈbjuʃən|n.|分配，分發；分布|中間一箱物資，分送給四個人。dis（分開）+ tribut（給）。|food *distribution*=食物發放;the *distribution* of wealth=財富分配;population *distribution*=人口分布|The *distribution* of free masks starts at nine.|免費口罩九點開始發放。|動詞 distribute。
+alternative|ɔlˈtɝnətɪv|n. / adj.|替代方案；替代的|左邊封路，還有右邊可以走。alter 是「另一個」。|have no *alternative* but to V (have no choice but to)=別無選擇只能;an *alternative* to=……的替代品;*alternative* energy=替代能源|Oat milk is a good *alternative* to regular milk.|燕麥奶是牛奶不錯的替代品。|`},
+{t:'人與人之間',s:'從點頭之交到放心相信，還有那些心事',d:`charm|tʃɑrm|n. / v.|魅力；迷住|一笑就閃閃發光的人。|have a lot of *charm*=很有魅力;the *charm* of the old town=老城的魅力;work like a *charm* (work perfectly)=效果好極了|I tried your trick for removing the stain, and it worked like a *charm*.|我試了你教的去污方法，效果好極了。|形容詞 charming。
+acquaintance|əˈkwentəns|n.|認識的人，點頭之交|遠遠說聲 Hi，中間還隔著距離。|an old *acquaintance*=舊識;make sb's *acquaintance* (meet sb for the first time)=結識某人;a mutual *acquaintance*=共同認識的人|I ran into an old *acquaintance* at the airport.|我在機場巧遇一位舊識。|拼字注意 acq。片語 be acquainted with。
+associate|əˈsoʃɪˌet|v. / n.|聯想；夥伴，同事|看到爆米花就想到電影。soci 是「同伴」，兩件事結伴出現。|*associate* A with B=把 A 和 B 聯想在一起;be *associated* with=與……有關;a business *associate*=生意夥伴（名詞）|I always *associate* the smell of popcorn with movies.|我一聞到爆米花的味道就會想到電影。|介系詞一定用 with。
+assure|əˈʃʊr|v.|向……保證，使放心|拍拍肩：「沒事，放心。」把你變得 sure。|*assure* sb that...=向某人保證……;*assure* sb of sth=向某人保證某事;I can *assure* you (Trust me)=我可以向你保證|He *assured* me of his support.|他向我保證他會支持我。|assure 後面先接「人」。ensure 是「確保」某事，後面接事。
+intention|ɪnˈtɛnʃən|n.|意圖，打算|腦子裡已經有靶心。tent 是「伸向」，心往那裡去。|have no *intention* of V-ing=無意做;with the *intention* of V-ing=打算要做;good *intentions*=好意|I have no *intention* of giving up now.|我現在沒有打算放棄。|動詞 intend to V。
+preoccupied|priˈɑkjəˌpaɪd|adj.|心事重重的，心不在焉的|腦子裡塞滿成績、錢、時間。pre（預先）+ occupied（被占用），別的進不來。|be *preoccupied* with=滿腦子都是;look *preoccupied* (seem to have a lot on one's mind)=看起來有心事;too *preoccupied* to V=心事太多而無法|You seem *preoccupied* today. Is everything OK?|你今天好像有心事，還好嗎？|
+disgust|dɪsˈɡʌst|n. / v.|厭惡，噁心；使作嘔|臭鞋子讓人臉都綠了。dis（不）+ gust（味道）。|in *disgust*=厭惡地;be *disgusted* by=對……感到噁心;to one's *disgust*=令某人反感的是|She threw the moldy bread away in *disgust*.|她一臉嫌惡地把發霉的麵包丟掉。|disgusting 形容東西噁心，disgusted 形容人覺得噁心。
+complicate|ˈkɑmpləˌket|v.|使複雜|從 A 到 B，線卻纏成一團。plic 是「摺」，摺在一起解不開。|*complicate* matters=使事情更複雜;to *complicate* things further=更麻煩的是;a *complicated* problem=複雜的問題|Don't tell him yet. It'll only *complicate* things.|先別告訴他，那只會讓事情更複雜。|
+capacity|kəˈpæsəti|n.|容量；能力|電梯擠滿七個人，到上限了。cap 是「抓、裝」。|a seating *capacity* of 500=可坐 500 人;filled to *capacity* (completely full)=客滿;the *capacity* to V=做……的能力|The stadium was filled to *capacity* for the final.|決賽那天體育場座無虛席。|`}
+];
+GS.forEach(a=>a.w=a.d.split('\n').map(s=>{const p=s.split('|');return{w:p[0],i:p[1],p:p[2],z:p[3],h:p[4],c:p[5].split(';').map(q=>{const j=q.lastIndexOf('=');return[q.slice(0,j),q.slice(j+1)]}),e:p[6],t:p[7],n:p[8]}}));
+const ALL=GS.flatMap(a=>a.w);
+// ---------- quizzes: sentence|answer|translation|clue ----------
+const QS=[`The suspect had ___ the scene before the police arrived.|fled|警察趕到之前，嫌犯已經逃離現場。|had 後面要過去分詞；the scene（現場）加上「警察來之前」，就是逃走。
+A ___ told the police she had seen a man break the window.|witness|一名目擊者告訴警方，她看到一個男人打破窗戶。|she had seen：親眼看到的人。
+The actor went out in ___, wearing a wig and sunglasses.|disguise|那位演員喬裝出門，戴著假髮和墨鏡。|wig 和 sunglasses 都是變裝道具；固定搭配 in disguise。
+The police are carrying out an ___ into the cause of the fire.|investigation|警方正在調查起火原因。|carry out an investigation into 是一整組，an 也提示母音開頭。
+Don't let the photo ___ you. The room is actually much smaller.|mislead|別被照片誤導了，房間其實小很多。|let 後面用原形動詞；actually 點出照片和事實不符。
+Driving without a license is a serious ___.|offense|無照駕駛是嚴重的違法行為。|without a license 是違法的事。
+From the smile on her face, it was ___ that she had passed the interview.|evident|從她臉上的笑容看得出來，她面試通過了。|it was ___ that 要形容詞；笑容就是看得見的憑據。
+I returned the wallet, so I can sleep with a clear ___.|conscience|我把錢包還回去了，可以問心無愧地睡覺。|還錢包加上 clear，就是 a clear conscience。
+The ___ salesman tricked the old couple into buying things they didn't need.|cunning|那個狡猾的推銷員騙老夫婦買了不需要的東西。|tricked 說明他很會算計；冠詞和名詞中間放形容詞。
+Luckily, the snake bite wasn't ___ because he got to the hospital in time.|fatal|幸好他及時送醫，蛇咬傷沒有致命。|Luckily 和 in time：沒有鬧出人命。`,
+`Freedom of speech is protected by the country's ___.|constitution|言論自由受該國憲法保障。|保障基本權利的根本大法。
+Taking photos is strictly ___ inside the museum.|forbidden|博物館內嚴禁拍照。|strictly forbidden 是固定搭配，被動用過去分詞。
+There was a fly in the soup, so the customer ___ a refund.|demanded|湯裡有隻蒼蠅，所以客人要求退錢。|理直氣壯要 a refund，用 demand。
+Try to ___ the two wrong options first, and then choose from the rest.|eliminate|先把兩個錯的選項刪掉，再從剩下的選。|the rest（剩下的）提示前面做了刪去。
+Language can be a real ___ when you first move to another country.|barrier|剛搬到另一個國家時，語言可能是很大的障礙。|a language barrier 的概念拆開來考。
+If you lose your passport, the first step in the ___ is to report it to the police.|procedure|護照遺失時，處理程序的第一步是報警。|the first step：有步驟的東西就是程序。
+She suggested moving the meeting online, but her boss ___ the idea right away.|dismissed|她提議把會議改到線上，老闆馬上否決了。|but 表示結果相反；dismiss an idea。
+After 20 years together, the band will ___ to exist next month.|cease|成軍 20 年後，這個樂團下個月就要解散了。|cease to exist（不復存在）。
+We had ___ trust in our coach and followed every word she said.|absolute|我們完全信任教練，她說的每句話都照做。|every word 表示信任毫無保留。
+English is still the ___ language in international business.|dominant|英文仍是國際商務的主要語言。|the dominant language：最有勢力的語言。`,
+`The red light ___ that the battery is running low.|indicates|紅燈表示電池快沒電了。|空格後接 that 子句，需要第三人稱單數動詞。
+She gave no ___ that she was planning to quit.|indication|她完全沒有透露打算辭職的跡象。|no 後面要名詞；give no indication that。
+He started shouting at us for no ___ reason.|apparent|他沒來由地開始對我們大吼。|for no apparent reason 整組記。
+I was so young then that I only have a ___ memory of the trip.|vague|當時我太小了，對那趟旅行只有模糊的印象。|so young 和 only：記不清楚。
+The course is divided into three ___ stages: listening, speaking, and writing.|distinct|課程分成三個不同的階段：聽、說、寫。|三個階段彼此分得開，用 distinct，不是 distinctive。
+You can recognize her songs at once because she has such a ___ voice.|distinctive|她的嗓音很有特色，一聽就知道是她的歌。|recognize at once：有特色所以好認，用 distinctive。
+Librarians ___ books by subject so that readers can find them easily.|classify|圖書館員依主題把書分類，方便讀者尋找。|by subject 是分類的標準。
+Please ___ to page 20 for the answers.|refer|答案請參考第 20 頁。|後面的 to 是關鍵：refer to。
+Students ___ more than half of the town's population.|constitute|學生占這個小鎮人口的一半以上。|部分 + constitute + 整體的比例。
+It's easy to ___ small mistakes when you are tired.|overlook|累的時候很容易忽略小錯誤。|tired 加 small mistakes：沒注意到。`,
+`My grandpa watches the ___ on TV every night to see if he'll need an umbrella.|weather broadcast|我爺爺每晚看電視的氣象播報，看看要不要帶傘。|on TV 和 umbrella：電視上的氣象節目。
+Economists ___ that prices will keep rising next year.|forecast|經濟學家預測明年物價會繼續上漲。|空格要動詞，next year 提示是預測。
+The new road led to the ___ of hundreds of trees.|destruction|那條新路導致數百棵樹被毀。|the ___ of 要名詞；蓋路讓樹沒了。
+The family went through years of financial ___ after the factory closed.|hardship|工廠關閉後，那家人過了好幾年經濟困難的日子。|went through 加 financial：熬過苦日子。
+Too much ___ to the sun can damage your skin.|exposure|曬太多太陽會傷皮膚。|exposure to the sun，to 是線索。
+This tiny ___ on your wrist can track your heart rate.|device|你手腕上這個小裝置可以追蹤心率。|戴在手腕上的「東西」，要名詞，不是 devise。
+The students ___ a plan to raise money for the trip.|devised|學生們想出一個計畫來籌旅費。|a plan 前面要動詞，不是 device。
+Volunteers are in charge of the ___ of food and water to flood victims.|distribution|志工負責把食物和水分發給水災災民。|the ___ of A to B：把 A 分給 B。
+The last train had left, so we had no ___ but to take a taxi.|alternative|末班車已經開走，我們只好搭計程車。|have no alternative but to V。
+My family doctor ___ me to a skin specialist.|referred|我的家庭醫生把我轉介給皮膚科專科醫生。|複習 refer 的另一個意思：refer sb to sb（轉介）。過去式雙寫 r。`,
+`She isn't a close friend, just an ___ I met at the gym.|acquaintance|她不是很熟的朋友，只是我在健身房認識的人。|not a close friend：交情不深。
+Many people ___ the smell of pine trees with Christmas.|associate|很多人聞到松樹的味道就會想到聖誕節。|往後看到 with：associate A with B。
+The doctor ___ us that the operation had gone well.|assured|醫生向我們保證手術很順利。|動詞後面先接人（us）再接 that。
+I have no ___ of selling this house. It means too much to me.|intention|我沒有打算賣這棟房子，它對我意義重大。|have no intention of V-ing。
+He was so ___ with work that he forgot his own birthday.|preoccupied|他滿腦子都是工作，連自己的生日都忘了。|be preoccupied with；結果是忘了生日。
+She pushed the plate away in ___ when she saw a hair in the soup.|disgust|她看到湯裡有頭髮，嫌惡地把盤子推開。|in disgust；推開盤子是線索。
+Let's not ___ things. A simple dinner at home is fine.|complicate|別把事情弄得太複雜，在家簡單吃頓飯就好。|後面的 simple 是反義線索。
+The concert hall has a seating ___ of two thousand.|capacity|這座音樂廳可容納兩千人。|a seating capacity of 加數字。
+The town has lost some of its ___ since the big hotels were built.|charm|自從蓋了大飯店，小鎮失去了一些魅力。|its 後面要名詞，lost 的是吸引人的特質。
+He was ___ from his job for being late too many times.|dismissed|他因為遲到太多次而被解僱。|複習 dismiss 的另一個意思：be dismissed from one's job。`
+].map(s=>s.split('\n').map(q=>{const p=q.split('|');return{s:p[0],a:p[1],z:p[2],k:p[3]}}));
+const $=i=>document.getElementById(i),b=s=>s.replace(/\*(.+?)\*/g,'<b>$1</b>'),shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const cn='一二三四五';
+// ---------- cards ----------
+const known=new Set(get('w48-known',[])),tts='speechSynthesis' in window;
+$('lk').innerHTML=GS.map((a,i)=>`<a href="#g${i+1}">${a.t}</a>`).join('')+'<a href="#qz">填空練習</a>';
+$('ws').innerHTML=GS.map((a,i)=>`<section class="band" id="g${i+1}"><div class="in"><div class="gh"><div><h2>第${cn[i]}組：${a.t}</h2><p>${a.s}</p></div><p id="k${i}"></p></div><div class="cs">${a.w.map(o=>`<article class="cd"><div class="pic">${pic(o.w)}</div><div class="hd"><h3 lang="en">${o.w}</h3>${tts?`<button type="button" data-say="${o.w}" aria-label="聽發音"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9z" fill="currentColor"/><path d="M16 8q4 4 0 8M19 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>`:''}</div><p><span class="ip">/${o.i}/ ${o.p}</span> <span class="mn zz">${o.z}</span></p><p class="hk">${o.h}</p><ul>${o.c.map(q=>`<li><span class="en" style="color:inherit" lang="en">${b(q[0])}</span> <span class="zz">${q[1]}</span></li>`).join('')}</ul><div class="ex"><p class="en" lang="en">${b(o.e)}</p><p class="zz">${o.t}</p></div>${o.n?`<p class="nt">${o.n}</p>`:''}<label class="kn"><input type="checkbox" id="kn-${o.w.replace(' ','-')}" data-k="${o.w}" ${known.has(o.w)?'checked':''}>記住了</label></article>`).join('')}</div><p class="gf"><button type="button" class="main" data-q="${i}">做這組的填空</button></p></div></section>`).join('');
+const cnt=()=>GS.forEach((a,i)=>$('k'+i).textContent=`記住 ${a.w.filter(o=>known.has(o.w)).length} / ${a.w.length}`);cnt();
+$('ws').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;e.target.checked?known.add(k):known.delete(k);put('w48-known',[...known]);cnt()});
+$('ws').addEventListener('click',e=>{const s=e.target.closest('[data-say]'),q=e.target.closest('[data-q]');
+ if(s){const u=new SpeechSynthesisUtterance(s.dataset.say);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}
+ else if(q){S.g=+q.dataset.q;S.on=0;draw();$('qz').scrollIntoView()}
+ else if(!e.target.closest('.kn'))e.target.closest('.cd')?.classList.toggle('sh')});
+['hz','hw'].forEach(i=>$(i).onclick=()=>{const on=$('ws').classList.toggle(i);$(i).setAttribute('aria-pressed',on);document.querySelectorAll('.cd.sh').forEach(c=>c.classList.remove('sh'))});
+// ---------- picture game ----------
+let gd=[],gw;
+const guess=first=>{if(!gd.length)gd=shuf(ALL);gw=first?ALL.find(o=>o.w==='cunning'):gd.pop();$('gp').innerHTML=pic(gw.w);$('gr').textContent='';
+ const near={evident:'apparent',apparent:'evident',indicate:'indication',indication:'indicate',forecast:'weather broadcast','weather broadcast':'forecast'}[gw.w];
+ $('go').innerHTML=shuf([gw,...shuf(ALL.filter(o=>o!==gw&&o.w!==near)).slice(0,3)]).map(o=>`<button type="button" data-w="${o.w}">${o.w}</button>`).join('')};
+$('go').onclick=e=>{const t=e.target.closest('[data-w]');if(!t)return;if(t.dataset.w!==gw.w){t.className='n';$('gr').textContent='再看一次圖，換一個試試。';return}
+ t.className='y';$('gr').textContent=`對了！${gw.w}：${gw.z}。${gw.h}`};
+$('gn').onclick=()=>guess();guess(true);
+// ---------- fill-in ----------
+let S={g:0,on:0,sp:false,a:QS.map(q=>q.map(()=>'')),ck:QS.map(()=>false)};
+const old=get('w48-quiz',null);if(old&&old.a?.length===5)S=old;
+const bank=QS.map(q=>q.map(o=>o.a).sort((m,n)=>m.localeCompare(n)));
+const ok=(g,i)=>S.a[g][i].trim().toLowerCase().replace(/\s+/g,' ')===QS[g][i].a||(QS[g][i].a==='offense'&&S.a[g][i].trim().toLowerCase()==='offence');
+const save=()=>{put('w48-quiz',S);window.claude?.hot?.snapshot?.(()=>S)};
+const drawBank=()=>{$('bk').innerHTML=bank[S.g].map(w=>`<button type="button" data-b="${w}" class="${S.a[S.g].includes(w)?'us':''}">${w}</button>`).join('')};
+const draw=()=>{const g=S.g,k=S.ck[g];
+ $('tb').innerHTML=GS.map((a,i)=>`<button type="button" data-t="${i}" aria-pressed="${i===g}">${a.t}</button>`).join('');
+ $('mo').setAttribute('aria-pressed',S.sp);$('mo').textContent=S.sp?'改回選字':'自己拼';$('qg').className='qg'+(S.sp?' sp':'');$('bk').hidden=S.sp;drawBank();
+ $('qs').innerHTML=QS[g].map((q,i)=>{const v=S.a[g][i].replace(/[&<>"]/g,''),m=k?(ok(g,i)?'y':'n'):'',cl=`bl ${m} ${!S.sp&&!k&&i===S.on?'on':''}`;
+ const bl=S.sp?`<input class="${cl}" id="q${g}-${i}" data-i="${i}" value="${v}" placeholder="${q.a[0]}…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="第 ${i+1} 題">`:`<button type="button" class="${cl}" data-i="${i}" aria-label="第 ${i+1} 題，${v||'空格'}">${v||'&nbsp;'}</button>`;
+ return`<li><p class="s" lang="en">${q.s.replace('___',bl)}</p>${k?`<div class="fb"><p class="${m}">${m==='y'?'答對了':'答案是'} <strong>${q.a}</strong></p><p>${q.z}</p><p>線索：${q.k}</p></div>`:''}</li>`}).join('');
+ const n=QS[g].filter((_,i)=>ok(g,i)).length;$('sc').textContent=k?`答對 ${n} / 10${n===10?'，全對！':''}`:'';$('rw').hidden=!k||n===10;save()};
+$('tb').onclick=e=>{const t=e.target.dataset.t;if(t!=null){S.g=+t;S.on=0;$('cp').hidden=true;draw()}};
+$('mo').onclick=()=>{S.sp=!S.sp;draw()};
+$('bk').onclick=e=>{const w=e.target.dataset.b;if(!w)return;const g=S.g;if(S.ck[g])S.ck[g]=false;const a=S.a[g],p=a.indexOf(w);if(p>=0)a[p]='';a[S.on]=w;
+ for(let j=1;j<=10;j++){const n=(S.on+j)%10;if(!a[n]){S.on=n;break}}draw()};
+$('qs').onclick=e=>{const t=e.target.closest('button.bl');if(!t)return;const i=+t.dataset.i;if(S.ck[S.g])S.ck[S.g]=false;else if(S.on===i)S.a[S.g][i]='';S.on=i;draw()};
+$('qs').oninput=e=>{S.a[S.g][+e.target.dataset.i]=e.target.value;save()};
+$('qs').onkeydown=e=>{if(e.key==='Enter'&&e.target.matches('input'))$(`q${S.g}-${+e.target.dataset.i+1}`)?.focus()};
+$('ck').onclick=()=>{S.ck[S.g]=true;draw()};
+$('rw').onclick=()=>{const g=S.g;S.a[g]=S.a[g].map((v,i)=>ok(g,i)?v:'');S.ck[g]=false;S.on=Math.max(0,S.a[g].indexOf(''));draw()};
+$('rs').onclick=()=>{S.a[S.g]=S.a[S.g].map(()=>'');S.ck[S.g]=false;S.on=0;draw()};
+const txt=gs=>gs.map(g=>`第${cn[g]}組：${GS[g].t}\n字庫：${bank[g].join(', ')}\n\n${QS[g].map((q,i)=>`${i+1}. ${q.s.replace('___','________')}`).join('\n')}`).join('\n\n')+'\n\n解答\n\n'+gs.map(g=>`第${cn[g]}組：${GS[g].t}\n${QS[g].map((q,i)=>`${i+1}. ${q.a}　${q.z}\n　線索：${q.k}`).join('\n')}`).join('\n\n');
+const copy=async(gs,bt)=>{const t=txt(gs),o=bt.textContent;try{await navigator.clipboard.writeText(t);bt.textContent='複製好了';setTimeout(()=>bt.textContent=o,1800)}catch{$('cp').hidden=false;$('cp').value=t;$('cp').focus();$('cp').select()}};
+$('c1').onclick=e=>copy([S.g],e.currentTarget);$('c5').onclick=e=>copy([0,1,2,3,4],e.currentTarget);
+const start=d=>{if(d?.a?.length===5)S=d;draw()};draw();window.claude?.hot?.ready?.(start);
+}
+</script></body></html>
