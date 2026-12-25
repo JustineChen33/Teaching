@@ -130,6 +130,22 @@
       border-radius: 6px;
       width: fit-content;
     }
+    .tag-mock {
+      background-color: #ebf8ff;
+      color: #2b6cb0;
+    }
+    .tag-dessert {
+      background-color: #fff5f7;
+      color: #b83280;
+    }
+    .tag-island {
+      background-color: #e6fffa;
+      color: #285e61;
+    }
+    .tag-island-boss {
+      background-color: #fefcbf;
+      color: #975a16;
+    }
     .tag-review {
       background-color: #fffaf0;
       color: #c05621;
@@ -165,15 +181,139 @@
   <div class="container">
     <header>
       <h1>Learning Hub</h1>
-      <p>點擊日期展開課程單元進行練習</p>
+      <p>點擊分類展開課程單元進行練習</p>
     </header>
 
     <div class="accordion-group">
-      <!-- 最新新增類別（預設展開） -->
+      <!-- 1225 類別 1：模擬考 -->
       <details class="date-folder" open>
         <summary class="date-header">
           <div class="date-title-wrap">
-            <span>最新單字重點複習</span>
+            <span>1225 學測英文模擬考</span>
+            <span class="date-badge">3 回</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="%E5%AD%B8%E6%B8%AC%E8%8B%B1%E6%96%87%E6%A8%A1%E6%93%AC%E8%80%83%20A.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-mock">模擬測驗</span>
+              <span class="card-title">學測英文模擬考 A</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%AD%B8%E6%B8%AC%E8%8B%B1%E6%96%87%E6%A8%A1%E6%93%AC%E8%80%83%20B.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-mock">模擬測驗</span>
+              <span class="card-title">學測英文模擬考 B</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%AD%B8%E6%B8%AC%E8%8B%B1%E6%96%87%E6%A8%A1%E6%93%AC%E8%80%83%20C.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-mock">模擬測驗</span>
+              <span class="card-title">學測英文模擬考 C</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </details>
+
+      <!-- 1225 類別 2：甜點大賽 -->
+      <details class="date-folder" open>
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>1225 甜點大賽特訓</span>
+            <span class="date-badge">3 個關卡</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="%E7%94%9C%E9%BB%9E%E5%A4%A7%E8%B3%BD1%20%E9%81%B8%E6%9D%90%20%E8%A9%9E%E5%BD%99_1.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-dessert">第一關</span>
+              <span class="card-title">甜點大賽 1：選材 詞彙</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E7%94%9C%E9%BB%9E%E5%A4%A7%E8%B3%BD2%20%E7%B5%84%E8%A3%9D%20%E6%96%87%E6%B3%95%E8%88%87%E6%96%87%E6%84%8F%E9%81%B8%E5%A1%AB.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-dessert">第二關</span>
+              <span class="card-title">甜點大賽 2：組裝 文法與文意選填</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E7%94%9C%E9%BB%9E%E5%A4%A7%E8%B3%BD3%20%E5%93%81%E9%91%91%20%E8%AA%9E%E6%84%8F%E8%88%87%E9%96%B1%E8%AE%80.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-dessert">第三關</span>
+              <span class="card-title">甜點大賽 3：品鑑 語意與閱讀</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </details>
+
+      <!-- 1225 類別 3：總複習（小島系列） -->
+      <details class="date-folder" open>
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>1225 小島總複習</span>
+            <span class="date-badge">5 個單元</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="%E5%B0%8F%E5%B3%B61%20%E6%B5%B7%E9%82%8A%E9%87%A3%E5%AD%97.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-island">小島探索</span>
+              <span class="card-title">小島 1：海邊釣字</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%B0%8F%E5%B3%B62%20%E6%9E%9C%E6%A8%B9%E6%90%96%E4%B8%80%E6%90%96.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-island">小島探索</span>
+              <span class="card-title">小島 2：果樹搖一搖</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%B0%8F%E5%B3%B63%20%E5%8C%96%E7%9F%B3%E9%91%91%E5%AE%9A%E6%89%80.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-island">小島探索</span>
+              <span class="card-title">小島 3：化石鑑定所</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%B0%8F%E5%B3%B64%20%E8%8A%B1%E5%9C%83%E9%85%8D%E5%B0%8D.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-island">小島探索</span>
+              <span class="card-title">小島 4：花圃配對</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+
+          <a href="%E5%B0%8F%E5%B3%B6%20%E5%B7%A8%E5%A4%A7%E7%B8%BD%E8%A4%87%E7%BF%92.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-island-boss">終極挑戰</span>
+              <span class="card-title">小島 巨大總複習</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </details>
+
+      <!-- 單字重點複習（預設收合） -->
+      <details class="date-folder">
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>單字重點複習</span>
             <span class="date-badge">1 個單元</span>
           </div>
           <span class="chevron">▼</span>
@@ -182,14 +322,14 @@
           <a href="%E8%A4%87%E7%BF%92%E4%B8%8A%E6%AC%A1%E4%B8%8D%E6%9C%83%E7%9A%84%2048%20%E5%80%8B%E8%8B%B1%E6%96%87%E5%96%AE%E5%AD%97.html" class="card">
             <div class="card-info">
               <span class="tag tag-review">重點複習</span>
-              <span class="card-title">複習上次不會的48個英文單字</span>
+              <span class="card-title">複習上次不會的 48 個英文單字</span>
             </div>
             <span class="arrow">→</span>
           </a>
         </div>
       </details>
 
-      <!-- 1223 類別（預設收合，點擊展開） -->
+      <!-- 1223 類別（預設收合） -->
       <details class="date-folder">
         <summary class="date-header">
           <div class="date-title-wrap">
@@ -241,7 +381,7 @@
         </div>
       </details>
 
-      <!-- 1209 類別（預設收合，點擊展開） -->
+      <!-- 1209 類別（預設收合） -->
       <details class="date-folder">
         <summary class="date-header">
           <div class="date-title-wrap">
