@@ -130,6 +130,10 @@
       border-radius: 6px;
       width: fit-content;
     }
+    .tag-flash {
+      background-color: #fefcbf;
+      color: #b7791f;
+    }
     .tag-mock {
       background-color: #ebf8ff;
       color: #2b6cb0;
@@ -185,8 +189,28 @@
     </header>
 
     <div class="accordion-group">
-      <!-- 1225 類別 1：模擬考 -->
+      <!-- 最新新增單元（預設展開） -->
       <details class="date-folder" open>
+        <summary class="date-header">
+          <div class="date-title-wrap">
+            <span>最新單字閃電複習</span>
+            <span class="date-badge">1 個單元</span>
+          </div>
+          <span class="chevron">▼</span>
+        </summary>
+        <div class="entry-list">
+          <a href="%E7%AC%AC%E5%85%AD%E7%B4%9A300%E5%AD%97%E9%96%83%E9%9B%BB%E8%A4%87%E7%BF%92.html" class="card">
+            <div class="card-info">
+              <span class="tag tag-flash">⚡ 閃電複習</span>
+              <span class="card-title">第六級 300 字閃電複習</span>
+            </div>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </details>
+
+      <!-- 1225 類別 1：模擬考 -->
+      <details class="date-folder">
         <summary class="date-header">
           <div class="date-title-wrap">
             <span>1225 學測英文模擬考</span>
@@ -222,7 +246,7 @@
       </details>
 
       <!-- 1225 類別 2：甜點大賽 -->
-      <details class="date-folder" open>
+      <details class="date-folder">
         <summary class="date-header">
           <div class="date-title-wrap">
             <span>1225 甜點大賽特訓</span>
@@ -258,7 +282,7 @@
       </details>
 
       <!-- 1225 類別 3：總複習（小島系列） -->
-      <details class="date-folder" open>
+      <details class="date-folder">
         <summary class="date-header">
           <div class="date-title-wrap">
             <span>1225 小島總複習</span>
